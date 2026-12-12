@@ -1,0 +1,926 @@
+{
+  "runs": [
+    {
+      "feature": "FR-05",
+      "browser": "chromium",
+      "automated": 27,
+      "executed": 27,
+      "passed": 8,
+      "failed": 19,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:13:16.514Z"
+    },
+    {
+      "feature": "FR-05",
+      "browser": "firefox",
+      "automated": 27,
+      "executed": 27,
+      "passed": 8,
+      "failed": 19,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:15:27.836Z"
+    },
+    {
+      "feature": "FR-05",
+      "browser": "webkit",
+      "automated": 27,
+      "executed": 27,
+      "passed": 8,
+      "failed": 19,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:19:06.923Z"
+    },
+    {
+      "feature": "FR-10",
+      "browser": "chromium",
+      "automated": 19,
+      "executed": 19,
+      "passed": 15,
+      "failed": 4,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:21:15.883Z"
+    },
+    {
+      "feature": "FR-10",
+      "browser": "firefox",
+      "automated": 19,
+      "executed": 19,
+      "passed": 15,
+      "failed": 4,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:21:30.979Z"
+    },
+    {
+      "feature": "FR-10",
+      "browser": "webkit",
+      "automated": 19,
+      "executed": 19,
+      "passed": 15,
+      "failed": 4,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:22:12.005Z"
+    },
+    {
+      "feature": "FR-18",
+      "browser": "chromium",
+      "automated": 24,
+      "executed": 24,
+      "passed": 19,
+      "failed": 5,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:22:30.106Z"
+    },
+    {
+      "feature": "FR-18",
+      "browser": "firefox",
+      "automated": 24,
+      "executed": 24,
+      "passed": 19,
+      "failed": 5,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:23:19.084Z"
+    },
+    {
+      "feature": "FR-18",
+      "browser": "webkit",
+      "automated": 24,
+      "executed": 24,
+      "passed": 19,
+      "failed": 5,
+      "skipped": 0,
+      "startTime": "2026-12-12T11:25:12.050Z"
+    }
+  ],
+  "perTest": {
+    "FR05-AT25": {
+      "id": "FR05-AT25",
+      "title": "FR05-AT25 [edge] locale en-US vẫn hiển thị giá kiểu Việt Nam",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT00": {
+      "id": "FR05-AT00",
+      "title": "FR05-AT00 [positive] trang chủ hiển thị đủ sản phẩm mẫu (ảnh, tên, giá, 1 thẻ h1)",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)"
+        }
+      ]
+    },
+    "FR05-AT01": {
+      "id": "FR05-AT01",
+      "title": "FR05-AT01 [positive] tìm chữ thường khớp đầu tên: \"iphone\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT02": {
+      "id": "FR05-AT02",
+      "title": "FR05-AT02 [positive] tìm chữ HOA bằng phím Enter: \"MACBOOK\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT03": {
+      "id": "FR05-AT03",
+      "title": "FR05-AT03 [positive] tìm chỉ gồm chữ số: \"15\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT04": {
+      "id": "FR05-AT04",
+      "title": "FR05-AT04 [positive] tìm tiếng Việt có dấu: \"Bàn phím\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT05": {
+      "id": "FR05-AT05",
+      "title": "FR05-AT05 [edge] tìm tiếng Việt có dấu viết HOA: \"BÀN PHÍM\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT06": {
+      "id": "FR05-AT06",
+      "title": "FR05-AT06 [positive] từ khóa có khoảng trắng ở giữa: \"Pro Max\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT07": {
+      "id": "FR05-AT07",
+      "title": "FR05-AT07 [positive] chuỗi con nằm giữa tên: \"Galaxy\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT08": {
+      "id": "FR05-AT08",
+      "title": "FR05-AT08 [positive] từ khóa khớp nhiều sản phẩm: \"Pro\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT09": {
+      "id": "FR05-AT09",
+      "title": "FR05-AT09 [negative] từ khóa không có trong dữ liệu: \"Nokia\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT10": {
+      "id": "FR05-AT10",
+      "title": "FR05-AT10 [negative] từ khóa chỉ có trong mô tả (không tìm theo mô tả): \"Apple\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT11": {
+      "id": "FR05-AT11",
+      "title": "FR05-AT11 [negative] payload SQL Injection: \"' OR '1'='1\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT12": {
+      "id": "FR05-AT12",
+      "title": "FR05-AT12 [edge] ký tự đại diện LIKE %: \"%\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT13": {
+      "id": "FR05-AT13",
+      "title": "FR05-AT13 [edge] ký tự & trong từ khóa: \"Pro&Max\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT14": {
+      "id": "FR05-AT14",
+      "title": "FR05-AT14 [edge] emoji 4 byte: \"📱\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT15": {
+      "id": "FR05-AT15",
+      "title": "FR05-AT15 [edge] giá 500 hiển thị \"500 ₫\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT16": {
+      "id": "FR05-AT16",
+      "title": "FR05-AT16 [positive] giá 50000 hiển thị \"50.000 ₫\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT17": {
+      "id": "FR05-AT17",
+      "title": "FR05-AT17 [edge] giá 1500000000 hiển thị \"1.500.000.000 ₫\"",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT18": {
+      "id": "FR05-AT18",
+      "title": "FR05-AT18 [negative] từ khóa HTML phải hiển thị an toàn: <b>abc</b>",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR05-09 (Reflected XSS)"
+        }
+      ]
+    },
+    "FR05-AT19": {
+      "id": "FR05-AT19",
+      "title": "FR05-AT19 [negative] từ khóa HTML phải hiển thị an toàn: <img src=x onerror=alert(1)>",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT20": {
+      "id": "FR05-AT20",
+      "title": "FR05-AT20 [positive] xóa từ khóa rồi Tìm → hiện lại toàn bộ sản phẩm",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR05-AT21": {
+      "id": "FR05-AT21",
+      "title": "FR05-AT21 [edge] gõ thêm nhưng chưa bấm Tìm → dòng kết quả giữ từ khóa đã tìm",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT22": {
+      "id": "FR05-AT22",
+      "title": "FR05-AT22 [negative] từ khóa \"'\" không làm lộ lỗi CSDL",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT23": {
+      "id": "FR05-AT23",
+      "title": "FR05-AT23 [edge] không có sản phẩm nào → empty state",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT24": {
+      "id": "FR05-AT24",
+      "title": "FR05-AT24 [negative] API trả HTML lỗi 500 → không render HTML, không lộ lỗi DB",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR05-AT26": {
+      "id": "FR05-AT26",
+      "title": "FR05-AT26 [edge] API chậm 3000 ms → có chỉ báo loading trong lúc chờ",
+      "feature": "FR-05",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": []
+    },
+    "FR10-AT01": {
+      "id": "FR10-AT01",
+      "title": "FR10-AT01 [positive] đơn \"pending\" – nút Hủy đơn hiển thị trên trang Hồ sơ",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT02": {
+      "id": "FR10-AT02",
+      "title": "FR10-AT02 [positive] đơn \"confirmed\" – nút Hủy đơn hiển thị trên trang Hồ sơ",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT03": {
+      "id": "FR10-AT03",
+      "title": "FR10-AT03 [negative] đơn \"shipping\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR10-01 (web hiện nút Hủy cho đơn đang giao)"
+        }
+      ]
+    },
+    "FR10-AT04": {
+      "id": "FR10-AT04",
+      "title": "FR10-AT04 [negative] đơn \"delivered\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT05": {
+      "id": "FR10-AT05",
+      "title": "FR10-AT05 [negative] đơn \"canceled\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT06": {
+      "id": "FR10-AT06",
+      "title": "FR10-AT06 [positive] user bấm \"Hủy đơn\" với đơn \"pending\" → đơn thành Đã hủy",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT07": {
+      "id": "FR10-AT07",
+      "title": "FR10-AT07 [positive] user bấm \"Hủy đơn\" với đơn \"confirmed\" → đơn thành Đã hủy",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT08": {
+      "id": "FR10-AT08",
+      "title": "FR10-AT08 [positive] admin chuyển pending → confirmed → shipping → delivered trên giao diện, user thấy \"Đã giao\"",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT09": {
+      "id": "FR10-AT09",
+      "title": "FR10-AT09 [edge] trang Hồ sơ mở sẵn, đơn đã sang delivered → bấm Hủy phải báo lỗi, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT18": {
+      "id": "FR10-AT18",
+      "title": "FR10-AT18 [negative] user-cancel với token \"none\" → 401, trạng thái giữ pending",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT19": {
+      "id": "FR10-AT19",
+      "title": "FR10-AT19 [negative] admin-status với token \"Bearer abc.def.ghi\" → 403, trạng thái giữ pending",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT10": {
+      "id": "FR10-AT10",
+      "title": "FR10-AT10 [negative] admin: delivered → canceled phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT11": {
+      "id": "FR10-AT11",
+      "title": "FR10-AT11 [negative] admin: canceled → delivered phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR10-02 (canceled → delivered được chấp nhận)"
+        }
+      ]
+    },
+    "FR10-AT12": {
+      "id": "FR10-AT12",
+      "title": "FR10-AT12 [negative] admin: pending → shipping phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT13": {
+      "id": "FR10-AT13",
+      "title": "FR10-AT13 [negative] admin: shipping → confirmed phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT14": {
+      "id": "FR10-AT14",
+      "title": "FR10-AT14 [edge] admin: pending → pending phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT15": {
+      "id": "FR10-AT15",
+      "title": "FR10-AT15 [edge] admin: pending → CONFIRMED phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR10-AT16": {
+      "id": "FR10-AT16",
+      "title": "FR10-AT16 [negative] user-cancel: shipping → canceled phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR10-03 (user hủy được đơn shipping)"
+        }
+      ]
+    },
+    "FR10-AT17": {
+      "id": "FR10-AT17",
+      "title": "FR10-AT17 [negative] user-on-admin-api: pending → confirmed phải bị từ chối, trạng thái giữ nguyên",
+      "feature": "FR-10",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR10-04 (API admin không kiểm tra role)"
+        }
+      ]
+    },
+    "FR18-AT22": {
+      "id": "FR18-AT22",
+      "title": "FR18-AT22 [edge] locale en-US vẫn hiển thị \"30.500.000 ₫\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR18-04 (định dạng tiền phụ thuộc locale trình duyệt)"
+        }
+      ]
+    },
+    "FR18-AT01": {
+      "id": "FR18-AT01",
+      "title": "FR18-AT01 [positive] admin xem đơn của tất cả user: người đặt, tổng tiền, địa chỉ, trạng thái",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT02": {
+      "id": "FR18-AT02",
+      "title": "FR18-AT02 [positive] đơn \"pending\" chỉ có nút hợp lệ: Xác nhận, Hủy",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT03": {
+      "id": "FR18-AT03",
+      "title": "FR18-AT03 [positive] đơn \"confirmed\" chỉ có nút hợp lệ: Giao hàng, Hủy",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT04": {
+      "id": "FR18-AT04",
+      "title": "FR18-AT04 [positive] đơn \"shipping\" chỉ có nút hợp lệ: Hoàn thành",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT05": {
+      "id": "FR18-AT05",
+      "title": "FR18-AT05 [edge] đơn \"delivered\" chỉ có nút hợp lệ: (không có nút)",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT06": {
+      "id": "FR18-AT06",
+      "title": "FR18-AT06 [negative] đơn \"canceled\" chỉ có nút hợp lệ: (không có nút)",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR18-01 (đơn Đã hủy có nút \"Đánh dấu Đã giao\")"
+        }
+      ]
+    },
+    "FR18-AT07": {
+      "id": "FR18-AT07",
+      "title": "FR18-AT07 [positive] bấm \"Xác nhận\" ở đơn \"pending\" → \"Đã xác nhận\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT08": {
+      "id": "FR18-AT08",
+      "title": "FR18-AT08 [positive] bấm \"Hủy\" ở đơn \"pending\" → \"Đã hủy\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT09": {
+      "id": "FR18-AT09",
+      "title": "FR18-AT09 [positive] bấm \"Giao hàng\" ở đơn \"confirmed\" → \"Đang giao\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT10": {
+      "id": "FR18-AT10",
+      "title": "FR18-AT10 [positive] bấm \"Hủy\" ở đơn \"confirmed\" → \"Đã hủy\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT11": {
+      "id": "FR18-AT11",
+      "title": "FR18-AT11 [positive] bấm \"Hoàn thành\" ở đơn \"shipping\" → \"Đã giao\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT12": {
+      "id": "FR18-AT12",
+      "title": "FR18-AT12 [edge] BVA tổng tiền 1 hiển thị \"1 ₫\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT13": {
+      "id": "FR18-AT13",
+      "title": "FR18-AT13 [edge] BVA tổng tiền 999 hiển thị \"999 ₫\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT14": {
+      "id": "FR18-AT14",
+      "title": "FR18-AT14 [edge] BVA tổng tiền 1000 hiển thị \"1.000 ₫\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT15": {
+      "id": "FR18-AT15",
+      "title": "FR18-AT15 [edge] BVA tổng tiền 1000001 hiển thị \"1.000.001 ₫\"",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT16": {
+      "id": "FR18-AT16",
+      "title": "FR18-AT16 [edge] địa chỉ \"A\" hiển thị \"A\" (an toàn)",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT17": {
+      "id": "FR18-AT17",
+      "title": "FR18-AT17 [negative] địa chỉ \"<b>BOLD</b>\" hiển thị \"<b>BOLD</b>\" (an toàn)",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+        }
+      ]
+    },
+    "FR18-AT18": {
+      "id": "FR18-AT18",
+      "title": "FR18-AT18 [negative] địa chỉ \"<img src=x onerror=alert('XSS')>\" hiển thị \"<img src=x onerror=alert('XSS')>\" (an toàn)",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+        }
+      ]
+    },
+    "FR18-AT19": {
+      "id": "FR18-AT19",
+      "title": "FR18-AT19 [edge] địa chỉ null hiển thị \"Chưa cập nhật\" (an toàn)",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT20": {
+      "id": "FR18-AT20",
+      "title": "FR18-AT20 [negative] user thường đăng nhập Web Admin bị từ chối",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT21": {
+      "id": "FR18-AT21",
+      "title": "FR18-AT21 [negative] token user đặt vào adminToken không được xem danh sách đơn",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "failed",
+        "firefox": "failed",
+        "webkit": "failed"
+      },
+      "annotations": [
+        {
+          "type": "bug",
+          "description": "BUG-FR18-03 (role chỉ kiểm tra ở client / API admin không kiểm tra role)"
+        }
+      ]
+    },
+    "FR18-AT24": {
+      "id": "FR18-AT24",
+      "title": "FR18-AT24 [negative] tên người đặt chứa HTML hiển thị nguyên văn",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": []
+    },
+    "FR18-AT23": {
+      "id": "FR18-AT23",
+      "title": "FR18-AT23 [edge] danh sách cũ: user đã tự hủy, admin bấm \"Xác nhận\" → báo lỗi, đơn hiển thị Đã hủy",
+      "feature": "FR-18",
+      "browsers": {
+        "chromium": "passed",
+        "firefox": "passed",
+        "webkit": "passed"
+      },
+      "annotations": [
+        {
+          "type": "observation",
+          "description": "Sau lỗi, UI vẫn hiển thị \"Chờ xác nhận\" thay vì \"Đã hủy\" (không tự làm mới)"
+        }
+      ]
+    }
+  }
+}

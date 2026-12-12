@@ -1,0 +1,1745 @@
+{
+  "config": {
+    "argv": [
+      "C:\\dev\\nodejs\\node.exe",
+      "D:\\University\\Testing\\HW04\\tests\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=chromium",
+      "--output=evidence-results",
+      "-g",
+      "FR05-AT16|FR05-AT00|FR05-AT05|FR05-AT11|FR05-AT12|FR05-AT13|FR05-AT09|FR05-AT19|FR05-AT21|FR05-AT24|FR05-AT26|FR10-AT03|FR10-AT11|FR10-AT16|FR10-AT17|FR18-AT06|FR18-AT18|FR18-AT21|FR18-AT22"
+    ],
+    "configFile": "D:\\University\\Testing\\HW04\\tests\\playwright.config.ts",
+    "rootDir": "D:/University/Testing/HW04/tests/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120317",
+      "Run at (ISO)": "2026-12-12T11:26:33.487Z",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/evidence-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:26:33.487Z",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/evidence-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:26:33.487Z",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/evidence-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:26:33.487Z",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\University\\Testing\\HW04\\tests\\evidence-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:26:33.487Z",
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "snapshotDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "locale": "vi-VN",
+          "screenshot": "on",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/evidence-chromium",
+          "open": "never",
+          "title": "Run by: 23120317 · 2026-12-12T11:26:33.487Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/evidence.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr05-search.spec.ts",
+      "file": "fr05-search.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-05 Xem danh sách & tìm kiếm sản phẩm",
+          "file": "fr05-search.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "FR05-AT00 [positive] trang chủ hiển thị đủ sản phẩm mẫu (ảnh, tên, giá, 1 thẻ h1)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15557,
+                      "error": {
+                        "message": "Error: iPhone 15 Pro Max: ảnh phải có alt mô tả\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img')\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - iPhone 15 Pro Max: ảnh phải có alt mô tả getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img')\u001b[22m\n\u001b[2m    11 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=iPhone+15\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: iPhone 15 Pro Max: ảnh phải có alt mô tả\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img')\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - iPhone 15 Pro Max: ảnh phải có alt mô tả getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img')\u001b[22m\n\u001b[2m    11 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=iPhone+15\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:26:82",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 82,
+                          "line": 26
+                        },
+                        "snippet": " \u001b[90m 24 |\u001b[39m       \u001b[36mconst\u001b[39m card \u001b[33m=\u001b[39m home\u001b[33m.\u001b[39mcard(p\u001b[33m.\u001b[39mname)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m       \u001b[90m// Pattern 3 – thuộc tính (alt mô tả, FR-24)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(card\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${p.name}: ảnh phải có alt mô tả`\u001b[39m)\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'alt'\u001b[39m\u001b[33m,\u001b[39m \u001b[35m/\\S+/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m1_000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(card\u001b[33m,\u001b[39m \u001b[32m`${p.name}: giá đúng định dạng FR-21`\u001b[39m)\u001b[33m.\u001b[39mtoContainText(p\u001b[33m.\u001b[39mprice\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m1_000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     }\n \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'FR-05/FR-21: đúng 1 thẻ <h1>'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 82,
+                            "line": 26
+                          },
+                          "message": "Error: iPhone 15 Pro Max: ảnh phải có alt mô tả\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img')\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - iPhone 15 Pro Max: ảnh phải có alt mô tả getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }).locator('img')\u001b[22m\n\u001b[2m    11 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=iPhone+15\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  24 |       const card = home.card(p.name);\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n> 26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n     |                                                                                  ^\n  27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:26:82"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 70,
+                            "line": 27
+                          },
+                          "message": "Error: iPhone 15 Pro Max: giá đúng định dạng FR-21\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) })\nExpected substring: \u001b[32m\"30.000.000 ₫\"\u001b[39m\nReceived string:    \u001b[31m\"iPhone 15 Pro Max30.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - iPhone 15 Pro Max: giá đúng định dạng FR-21 getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) }) with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'iPhone 15 Pro Max', exact: true, level: 2 }) })\u001b[22m\n\u001b[2m    11 × locator resolved to <div class=\"border rounded shadow-sm p-4 flex flex-col bg-white\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"iPhone 15 Pro Max30.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[22m\n\n\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n  26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n> 27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n     |                                                                      ^\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n  30 |     linkBug('BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)');\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:27:70"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 82,
+                            "line": 26
+                          },
+                          "message": "Error: Samsung Galaxy S24 Ultra: ảnh phải có alt mô tả\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Samsung Galaxy S24 Ultra', exact: true, level: 2 }) }).locator('img')\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - Samsung Galaxy S24 Ultra: ảnh phải có alt mô tả getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Samsung Galaxy S24 Ultra', exact: true, level: 2 }) }).locator('img') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Samsung Galaxy S24 Ultra', exact: true, level: 2 }) }).locator('img')\u001b[22m\n\u001b[2m    11 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=Samsung+S24\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  24 |       const card = home.card(p.name);\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n> 26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n     |                                                                                  ^\n  27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:26:82"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 70,
+                            "line": 27
+                          },
+                          "message": "Error: Samsung Galaxy S24 Ultra: giá đúng định dạng FR-21\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Samsung Galaxy S24 Ultra', exact: true, level: 2 }) })\nExpected substring: \u001b[32m\"28.000.000 ₫\"\u001b[39m\nReceived string:    \u001b[31m\"Samsung Galaxy S24 Ultra28.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - Samsung Galaxy S24 Ultra: giá đúng định dạng FR-21 getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Samsung Galaxy S24 Ultra', exact: true, level: 2 }) }) with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Samsung Galaxy S24 Ultra', exact: true, level: 2 }) })\u001b[22m\n\u001b[2m    11 × locator resolved to <div class=\"border rounded shadow-sm p-4 flex flex-col bg-white\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Samsung Galaxy S24 Ultra28.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[22m\n\n\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n  26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n> 27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n     |                                                                      ^\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n  30 |     linkBug('BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)');\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:27:70"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 82,
+                            "line": 26
+                          },
+                          "message": "Error: MacBook Pro M3: ảnh phải có alt mô tả\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'MacBook Pro M3', exact: true, level: 2 }) }).locator('img')\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - MacBook Pro M3: ảnh phải có alt mô tả getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'MacBook Pro M3', exact: true, level: 2 }) }).locator('img') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'MacBook Pro M3', exact: true, level: 2 }) }).locator('img')\u001b[22m\n\u001b[2m    11 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=Macbook+Pro\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  24 |       const card = home.card(p.name);\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n> 26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n     |                                                                                  ^\n  27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:26:82"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 70,
+                            "line": 27
+                          },
+                          "message": "Error: MacBook Pro M3: giá đúng định dạng FR-21\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'MacBook Pro M3', exact: true, level: 2 }) })\nExpected substring: \u001b[32m\"45.000.000 ₫\"\u001b[39m\nReceived string:    \u001b[31m\"MacBook Pro M345.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - MacBook Pro M3: giá đúng định dạng FR-21 getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'MacBook Pro M3', exact: true, level: 2 }) }) with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'MacBook Pro M3', exact: true, level: 2 }) })\u001b[22m\n\u001b[2m    11 × locator resolved to <div class=\"border rounded shadow-sm p-4 flex flex-col bg-white\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"MacBook Pro M345.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[22m\n\n\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n  26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n> 27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n     |                                                                      ^\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n  30 |     linkBug('BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)');\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:27:70"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 82,
+                            "line": 26
+                          },
+                          "message": "Error: Tai nghe AirPods Pro 2: ảnh phải có alt mô tả\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Tai nghe AirPods Pro 2', exact: true, level: 2 }) }).locator('img')\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - Tai nghe AirPods Pro 2: ảnh phải có alt mô tả getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Tai nghe AirPods Pro 2', exact: true, level: 2 }) }).locator('img') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Tai nghe AirPods Pro 2', exact: true, level: 2 }) }).locator('img')\u001b[22m\n\u001b[2m    11 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=AirPods+Pro\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  24 |       const card = home.card(p.name);\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n> 26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n     |                                                                                  ^\n  27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:26:82"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 70,
+                            "line": 27
+                          },
+                          "message": "Error: Tai nghe AirPods Pro 2: giá đúng định dạng FR-21\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Tai nghe AirPods Pro 2', exact: true, level: 2 }) })\nExpected substring: \u001b[32m\"6.000.000 ₫\"\u001b[39m\nReceived string:    \u001b[31m\"Tai nghe AirPods Pro 26.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - Tai nghe AirPods Pro 2: giá đúng định dạng FR-21 getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Tai nghe AirPods Pro 2', exact: true, level: 2 }) }) with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Tai nghe AirPods Pro 2', exact: true, level: 2 }) })\u001b[22m\n\u001b[2m    11 × locator resolved to <div class=\"border rounded shadow-sm p-4 flex flex-col bg-white\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Tai nghe AirPods Pro 26.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[22m\n\n\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n  26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n> 27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n     |                                                                      ^\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n  30 |     linkBug('BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)');\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:27:70"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 82,
+                            "line": 26
+                          },
+                          "message": "Error: Bàn phím cơ Keychron Q1: ảnh phải có alt mô tả\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Bàn phím cơ Keychron Q1', exact: true, level: 2 }) }).locator('img')\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - Bàn phím cơ Keychron Q1: ảnh phải có alt mô tả getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Bàn phím cơ Keychron Q1', exact: true, level: 2 }) }).locator('img') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Bàn phím cơ Keychron Q1', exact: true, level: 2 }) }).locator('img')\u001b[22m\n\u001b[2m    10 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=Keychron+Q1\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  24 |       const card = home.card(p.name);\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n> 26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n     |                                                                                  ^\n  27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:26:82"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 70,
+                            "line": 27
+                          },
+                          "message": "Error: Bàn phím cơ Keychron Q1: giá đúng định dạng FR-21\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Bàn phím cơ Keychron Q1', exact: true, level: 2 }) })\nExpected substring: \u001b[32m\"4.000.000 ₫\"\u001b[39m\nReceived string:    \u001b[31m\"Bàn phím cơ Keychron Q14.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[39m\nTimeout: 1000ms\n\nCall log:\n\u001b[2m  - Bàn phím cơ Keychron Q1: giá đúng định dạng FR-21 getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Bàn phím cơ Keychron Q1', exact: true, level: 2 }) }) with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)').filter({ has: getByRole('heading', { name: 'Bàn phím cơ Keychron Q1', exact: true, level: 2 }) })\u001b[22m\n\u001b[2m    11 × locator resolved to <div class=\"border rounded shadow-sm p-4 flex flex-col bg-white\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Bàn phím cơ Keychron Q14.000.000 VNDXem chi tiếtThêm vào giỏ\"\u001b[22m\n\n\n  25 |       // Pattern 3 – thuộc tính (alt mô tả, FR-24)\n  26 |       await expect.soft(card.locator('img'), `${p.name}: ảnh phải có alt mô tả`).toHaveAttribute('alt', /\\S+/, { timeout: 1_000 });\n> 27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n     |                                                                      ^\n  28 |     }\n  29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n  30 |     linkBug('BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)');\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:27:70"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 75,
+                            "line": 29
+                          },
+                          "message": "Error: FR-05/FR-21: đúng 1 thẻ <h1>\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('h1')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - FR-05/FR-21: đúng 1 thẻ <h1> locator('h1') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('h1')\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  27 |       await expect.soft(card, `${p.name}: giá đúng định dạng FR-21`).toContainText(p.price, { timeout: 1_000 });\n  28 |     }\n> 29 |     await expect.soft(page.locator('h1'), 'FR-05/FR-21: đúng 1 thẻ <h1>').toHaveCount(1);\n     |                                                                           ^\n  30 |     linkBug('BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)');\n  31 |   });\n  32 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:29:75"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:26:33.946Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR05-01 (giá \"VND\"), BUG-FR05-02 (alt rỗng), BUG-FR05-03 (2 thẻ h1)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-70fa6-m-mẫu-ảnh-tên-giá-1-thẻ-h1--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-70fa6-m-mẫu-ảnh-tên-giá-1-thẻ-h1--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 82,
+                        "line": 26
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-5c67ca0011a3868ec7cb",
+              "file": "fr05-search.spec.ts",
+              "line": 15,
+              "column": 3
+            },
+            {
+              "title": "FR05-AT05 [edge] tìm tiếng Việt có dấu viết HOA: \"BÀN PHÍM\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5491,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByRole('heading', { level: 2 })\nTimeout: 5000ms\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[32m- Array [\u001b[39m\n\u001b[32m-   \"Bàn phím cơ Keychron Q1\",\u001b[39m\n\u001b[32m- ]\u001b[39m\n\u001b[31m+ Array []\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('main').getByRole('heading', { level: 2 }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByRole('heading', { level: 2 })\u001b[22m\n\u001b[2m    14 × locator resolved to 0 elements\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByRole('heading', { level: 2 })\nTimeout: 5000ms\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[32m- Array [\u001b[39m\n\u001b[32m-   \"Bàn phím cơ Keychron Q1\",\u001b[39m\n\u001b[32m- ]\u001b[39m\n\u001b[31m+ Array []\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('main').getByRole('heading', { level: 2 }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByRole('heading', { level: 2 })\u001b[22m\n\u001b[2m    14 × locator resolved to 0 elements\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:47:34",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 34,
+                          "line": 47
+                        },
+                        "snippet": " \u001b[90m 45 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39memptyState()\u001b[33m,\u001b[39m \u001b[32m'FR-05/FR-24: phải có empty state'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m       } \u001b[36melse\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mnames)\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m       }\n \u001b[90m 49 |\u001b[39m       \u001b[36mif\u001b[39m ([\u001b[32m'FR05-AT05'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'FR05-AT11'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'FR05-AT12'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'FR05-AT13'\u001b[39m]\u001b[33m.\u001b[39mincludes(tc\u001b[33m.\u001b[39mid) \u001b[33m||\u001b[39m tc\u001b[33m.\u001b[39mexpected\u001b[33m.\u001b[39mlength \u001b[33m===\u001b[39m \u001b[35m0\u001b[39m) {\n \u001b[90m 50 |\u001b[39m         linkBug("
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 34,
+                            "line": 47
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByRole('heading', { level: 2 })\nTimeout: 5000ms\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[32m- Array [\u001b[39m\n\u001b[32m-   \"Bàn phím cơ Keychron Q1\",\u001b[39m\n\u001b[32m- ]\u001b[39m\n\u001b[31m+ Array []\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('main').getByRole('heading', { level: 2 }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByRole('heading', { level: 2 })\u001b[22m\n\u001b[2m    14 × locator resolved to 0 elements\u001b[22m\n\n\n  45 |         await expect(home.emptyState(), 'FR-05/FR-24: phải có empty state').toBeVisible();\n  46 |       } else {\n> 47 |         await expect(home.names).toHaveText(tc.expected);\n     |                                  ^\n  48 |       }\n  49 |       if (['FR05-AT05', 'FR05-AT11', 'FR05-AT12', 'FR05-AT13'].includes(tc.id) || tc.expected.length === 0) {\n  50 |         linkBug(\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:47:34"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:26:50.104Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-3a87d-t-có-dấu-viết-HOA-BÀN-PHÍM--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-3a87d-t-có-dấu-viết-HOA-BÀN-PHÍM--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 34,
+                        "line": 47
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-8ec2f89f2f7fec38ec29",
+              "file": "fr05-search.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "FR05-AT09 [negative] từ khóa không có trong dữ liệu: \"Nokia\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5489,
+                      "error": {
+                        "message": "Error: FR-05/FR-24: phải có empty state\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - FR-05/FR-24: phải có empty state getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i)\u001b[22m\n",
+                        "stack": "Error: FR-05/FR-24: phải có empty state\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - FR-05/FR-24: phải có empty state getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i)\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:45:77",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 77,
+                          "line": 45
+                        },
+                        "snippet": " \u001b[90m 43 |\u001b[39m         \u001b[90m// Fix review: v1 dùng toHaveText([]) → pass \"rỗng\" cả khi trang chưa tải xong. Thêm 2 kiểm tra dương:\u001b[39m\n \u001b[90m 44 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mcards)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39memptyState()\u001b[33m,\u001b[39m \u001b[32m'FR-05/FR-24: phải có empty state'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       } \u001b[36melse\u001b[39m {\n \u001b[90m 47 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mnames)\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 77,
+                            "line": 45
+                          },
+                          "message": "Error: FR-05/FR-24: phải có empty state\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - FR-05/FR-24: phải có empty state getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(không tìm thấy|không có|chưa có).*(sản phẩm|kết quả)/i)\u001b[22m\n\n\n  43 |         // Fix review: v1 dùng toHaveText([]) → pass \"rỗng\" cả khi trang chưa tải xong. Thêm 2 kiểm tra dương:\n  44 |         await expect(home.cards).toHaveCount(0);\n> 45 |         await expect(home.emptyState(), 'FR-05/FR-24: phải có empty state').toBeVisible();\n     |                                                                             ^\n  46 |       } else {\n  47 |         await expect(home.names).toHaveText(tc.expected);\n  48 |       }\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:45:77"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:26:56.147Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-9c903-ông-có-trong-dữ-liệu-Nokia--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-9c903-ông-có-trong-dữ-liệu-Nokia--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 77,
+                        "line": 45
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-27f6e7f62db15306421a",
+              "file": "fr05-search.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "FR05-AT11 [negative] payload SQL Injection: \"' OR '1'='1\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5534,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('div:has(> h2)')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('main').locator('div:has(> h2)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('div:has(> h2)')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('main').locator('div:has(> h2)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:44:34",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 34,
+                          "line": 44
+                        },
+                        "snippet": " \u001b[90m 42 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpected\u001b[33m.\u001b[39mlength \u001b[33m===\u001b[39m \u001b[35m0\u001b[39m) {\n \u001b[90m 43 |\u001b[39m         \u001b[90m// Fix review: v1 dùng toHaveText([]) → pass \"rỗng\" cả khi trang chưa tải xong. Thêm 2 kiểm tra dương:\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 44 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mcards)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 45 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39memptyState()\u001b[33m,\u001b[39m \u001b[32m'FR-05/FR-24: phải có empty state'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m       } \u001b[36melse\u001b[39m {\n \u001b[90m 47 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mnames)\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 34,
+                            "line": 44
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('div:has(> h2)')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('main').locator('div:has(> h2)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n\n\n  42 |       if (tc.expected.length === 0) {\n  43 |         // Fix review: v1 dùng toHaveText([]) → pass \"rỗng\" cả khi trang chưa tải xong. Thêm 2 kiểm tra dương:\n> 44 |         await expect(home.cards).toHaveCount(0);\n     |                                  ^\n  45 |         await expect(home.emptyState(), 'FR-05/FR-24: phải có empty state').toBeVisible();\n  46 |       } else {\n  47 |         await expect(home.names).toHaveText(tc.expected);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:44:34"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:02.198Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-1289e-yload-SQL-Injection-OR-1-1--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-1289e-yload-SQL-Injection-OR-1-1--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 34,
+                        "line": 44
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-1a29c101dabd8f2add56",
+              "file": "fr05-search.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "FR05-AT12 [edge] ký tự đại diện LIKE %: \"%\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5514,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('div:has(> h2)')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('main').locator('div:has(> h2)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('div:has(> h2)')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('main').locator('div:has(> h2)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:44:34",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 34,
+                          "line": 44
+                        },
+                        "snippet": " \u001b[90m 42 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpected\u001b[33m.\u001b[39mlength \u001b[33m===\u001b[39m \u001b[35m0\u001b[39m) {\n \u001b[90m 43 |\u001b[39m         \u001b[90m// Fix review: v1 dùng toHaveText([]) → pass \"rỗng\" cả khi trang chưa tải xong. Thêm 2 kiểm tra dương:\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 44 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mcards)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 45 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39memptyState()\u001b[33m,\u001b[39m \u001b[32m'FR-05/FR-24: phải có empty state'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m       } \u001b[36melse\u001b[39m {\n \u001b[90m 47 |\u001b[39m         \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mnames)\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 34,
+                            "line": 44
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('div:has(> h2)')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('main').locator('div:has(> h2)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n\n\n  42 |       if (tc.expected.length === 0) {\n  43 |         // Fix review: v1 dùng toHaveText([]) → pass \"rỗng\" cả khi trang chưa tải xong. Thêm 2 kiểm tra dương:\n> 44 |         await expect(home.cards).toHaveCount(0);\n     |                                  ^\n  45 |         await expect(home.emptyState(), 'FR-05/FR-24: phải có empty state').toBeVisible();\n  46 |       } else {\n  47 |         await expect(home.names).toHaveText(tc.expected);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:44:34"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:08.304Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-58a16-2-edge-ký-tự-đại-diện-LIKE--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-58a16-2-edge-ký-tự-đại-diện-LIKE--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 34,
+                        "line": 44
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-64d52b0fe4aba1fa81a6",
+              "file": "fr05-search.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "FR05-AT13 [edge] ký tự & trong từ khóa: \"Pro&Max\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5504,
+                      "error": {
+                        "message": "Error: từ khóa server nhận phải đúng từ khóa người dùng nhập\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Pro\u001b[7m&Max\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Pro\"\u001b[39m",
+                        "stack": "Error: từ khóa server nhận phải đúng từ khóa người dùng nhập\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Pro\u001b[7m&Max\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Pro\"\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:39:82",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 82,
+                          "line": 39
+                        },
+                        "snippet": " \u001b[90m 37 |\u001b[39m       \u001b[36mconst\u001b[39m sent \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m home\u001b[33m.\u001b[39msearch(tc\u001b[33m.\u001b[39mkeyword\u001b[33m,\u001b[39m tc\u001b[33m.\u001b[39mvia \u001b[36mas\u001b[39m \u001b[32m'button'\u001b[39m \u001b[33m|\u001b[39m \u001b[32m'enter'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m       \u001b[90m// Fix review: v1 không kiểm tra từ khóa thực sự gửi lên server (lỗi không encode URL bị che).\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(sent\u001b[33m,\u001b[39m \u001b[32m'từ khóa server nhận phải đúng từ khóa người dùng nhập'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mkeyword)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m       \u001b[90m// Pattern 4 – echo từ khóa hiển thị dạng text (toContainText)\u001b[39m\n \u001b[90m 41 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(home\u001b[33m.\u001b[39mecho)\u001b[33m.\u001b[39mtoContainText(tc\u001b[33m.\u001b[39mkeyword)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpected\u001b[33m.\u001b[39mlength \u001b[33m===\u001b[39m \u001b[35m0\u001b[39m) {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 82,
+                            "line": 39
+                          },
+                          "message": "Error: từ khóa server nhận phải đúng từ khóa người dùng nhập\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Pro\u001b[7m&Max\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"Pro\"\u001b[39m\n\n  37 |       const sent = await home.search(tc.keyword, tc.via as 'button' | 'enter');\n  38 |       // Fix review: v1 không kiểm tra từ khóa thực sự gửi lên server (lỗi không encode URL bị che).\n> 39 |       expect.soft(sent, 'từ khóa server nhận phải đúng từ khóa người dùng nhập').toBe(tc.keyword);\n     |                                                                                  ^\n  40 |       // Pattern 4 – echo từ khóa hiển thị dạng text (toContainText)\n  41 |       await expect.soft(home.echo).toContainText(tc.keyword);\n  42 |       if (tc.expected.length === 0) {\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:39:82"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 34,
+                            "line": 44
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('div:has(> h2)')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('main').locator('div:has(> h2)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('div:has(> h2)')\u001b[22m\n\u001b[2m    14 × locator resolved to 3 elements\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n\n\n  42 |       if (tc.expected.length === 0) {\n  43 |         // Fix review: v1 dùng toHaveText([]) → pass \"rỗng\" cả khi trang chưa tải xong. Thêm 2 kiểm tra dương:\n> 44 |         await expect(home.cards).toHaveCount(0);\n     |                                  ^\n  45 |         await expect(home.emptyState(), 'FR-05/FR-24: phải có empty state').toBeVisible();\n  46 |       } else {\n  47 |         await expect(home.names).toHaveText(tc.expected);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:44:34"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:14.444Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-c8dd7-ý-tự-trong-từ-khóa-Pro-Max--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-c8dd7-ý-tự-trong-từ-khóa-Pro-Max--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 82,
+                        "line": 39
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-1a4eaeebbcc4739c51b2",
+              "file": "fr05-search.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "FR05-AT16 [positive] giá 50000 hiển thị \"50.000 ₫\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 459,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"50.000 \u001b[7m₫\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"50.000 \u001b[7mVND\u001b[27m\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"50.000 \u001b[7m₫\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"50.000 \u001b[7mVND\u001b[27m\"\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:69:31",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 31,
+                          "line": 69
+                        },
+                        "snippet": " \u001b[90m 67 |\u001b[39m       \u001b[36mconst\u001b[39m priceText \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m home\u001b[33m.\u001b[39mcard(p\u001b[33m.\u001b[39mname)\u001b[33m.\u001b[39mlocator(\u001b[32m'p'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m 68 |\u001b[39m       \u001b[90m// Pattern 5 – so sánh giá trị sau chuẩn hóa (toBe) – tránh NBSP khác nhau giữa trình duyệt\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 69 |\u001b[39m       expect(norm(priceText))\u001b[33m.\u001b[39mtoBe(p\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 70 |\u001b[39m       linkBug(\u001b[32m'BUG-FR05-01'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 71 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 72 |\u001b[39m   }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 31,
+                            "line": 69
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"50.000 \u001b[7m₫\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"50.000 \u001b[7mVND\u001b[27m\"\u001b[39m\n\n  67 |       const priceText = await home.card(p.name).locator('p').first().textContent();\n  68 |       // Pattern 5 – so sánh giá trị sau chuẩn hóa (toBe) – tránh NBSP khác nhau giữa trình duyệt\n> 69 |       expect(norm(priceText)).toBe(p.expected);\n     |                               ^\n  70 |       linkBug('BUG-FR05-01');\n  71 |     });\n  72 |   }\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:69:31"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:20.542Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-fff82-iá-50000-hiển-thị-50-000-₫--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-fff82-iá-50000-hiển-thị-50-000-₫--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 31,
+                        "line": 69
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-3fe53e359afc44d83c95",
+              "file": "fr05-search.spec.ts",
+              "line": 63,
+              "column": 5
+            },
+            {
+              "title": "FR05-AT19 [negative] từ khóa HTML phải hiển thị an toàn: <img src=x onerror=alert(1)>",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 10528,
+                      "error": {
+                        "message": "Error: từ khóa hiển thị nguyên văn\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText('Kết quả tìm kiếm cho:')\nExpected substring: \u001b[32m\"<img src=x onerror=alert(1)>\"\u001b[39m\nReceived string:    \u001b[31m\"Kết quả tìm kiếm cho: \"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - từ khóa hiển thị nguyên văn getByRole('main').getByText('Kết quả tìm kiếm cho:') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText('Kết quả tìm kiếm cho:')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"mb-4 text-gray-600\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Kết quả tìm kiếm cho: \"\u001b[22m\n",
+                        "stack": "Error: từ khóa hiển thị nguyên văn\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText('Kết quả tìm kiếm cho:')\nExpected substring: \u001b[32m\"<img src=x onerror=alert(1)>\"\u001b[39m\nReceived string:    \u001b[31m\"Kết quả tìm kiếm cho: \"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - từ khóa hiển thị nguyên văn getByRole('main').getByText('Kết quả tìm kiếm cho:') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText('Kết quả tìm kiếm cho:')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"mb-4 text-gray-600\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Kết quả tìm kiếm cho: \"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:80:67",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 67,
+                          "line": 80
+                        },
+                        "snippet": " \u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m home\u001b[33m.\u001b[39mopen()\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m       \u001b[36mawait\u001b[39m home\u001b[33m.\u001b[39msearch(x\u001b[33m.\u001b[39mkeyword)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 80 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(home\u001b[33m.\u001b[39mecho\u001b[33m,\u001b[39m \u001b[32m'từ khóa hiển thị nguyên văn'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(x\u001b[33m.\u001b[39mkeyword)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(home\u001b[33m.\u001b[39mmain\u001b[33m.\u001b[39mlocator(x\u001b[33m.\u001b[39mforbiddenSelector)\u001b[33m,\u001b[39m \u001b[32m'không chèn phần tử HTML từ từ khóa'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m       \u001b[90m// Fix review: v1 kiểm tra dialog ngay sau khi bấm → alert do onerror bắn trễ (sau khi ảnh \"x\" lỗi 404)\u001b[39m\n \u001b[90m 83 |\u001b[39m       \u001b[90m// có thể bị bỏ sót. Chờ mạng rảnh (ảnh đã tải xong/lỗi xong) rồi mới kết luận.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 67,
+                            "line": 80
+                          },
+                          "message": "Error: từ khóa hiển thị nguyên văn\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText('Kết quả tìm kiếm cho:')\nExpected substring: \u001b[32m\"<img src=x onerror=alert(1)>\"\u001b[39m\nReceived string:    \u001b[31m\"Kết quả tìm kiếm cho: \"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - từ khóa hiển thị nguyên văn getByRole('main').getByText('Kết quả tìm kiếm cho:') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText('Kết quả tìm kiếm cho:')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"mb-4 text-gray-600\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Kết quả tìm kiếm cho: \"\u001b[22m\n\n\n  78 |       await home.open();\n  79 |       await home.search(x.keyword);\n> 80 |       await expect.soft(home.echo, 'từ khóa hiển thị nguyên văn').toContainText(x.keyword);\n     |                                                                   ^\n  81 |       await expect.soft(home.main.locator(x.forbiddenSelector), 'không chèn phần tử HTML từ từ khóa').toHaveCount(0);\n  82 |       // Fix review: v1 kiểm tra dialog ngay sau khi bấm → alert do onerror bắn trễ (sau khi ảnh \"x\" lỗi 404)\n  83 |       // có thể bị bỏ sót. Chờ mạng rảnh (ảnh đã tải xong/lỗi xong) rồi mới kết luận.\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:80:67"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 103,
+                            "line": 81
+                          },
+                          "message": "Error: không chèn phần tử HTML từ từ khóa\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('img[src=\\'x\\']')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - không chèn phần tử HTML từ từ khóa getByRole('main').locator('img[src=\\'x\\']') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('img[src=\\'x\\']')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  79 |       await home.search(x.keyword);\n  80 |       await expect.soft(home.echo, 'từ khóa hiển thị nguyên văn').toContainText(x.keyword);\n> 81 |       await expect.soft(home.main.locator(x.forbiddenSelector), 'không chèn phần tử HTML từ từ khóa').toHaveCount(0);\n     |                                                                                                       ^\n  82 |       // Fix review: v1 kiểm tra dialog ngay sau khi bấm → alert do onerror bắn trễ (sau khi ảnh \"x\" lỗi 404)\n  83 |       // có thể bị bỏ sót. Chờ mạng rảnh (ảnh đã tải xong/lỗi xong) rồi mới kết luận.\n  84 |       await page.waitForLoadState('networkidle');\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:81:103"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 57,
+                            "line": 85
+                          },
+                          "message": "Error: không có hộp thoại alert (XSS)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"1\",\u001b[39m\n\u001b[31m+   \"1\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  83 |       // có thể bị bỏ sót. Chờ mạng rảnh (ảnh đã tải xong/lỗi xong) rồi mới kết luận.\n  84 |       await page.waitForLoadState('networkidle');\n> 85 |       expect(dialogs, 'không có hộp thoại alert (XSS)').toEqual([]);\n     |                                                         ^\n  86 |       linkBug('BUG-FR05-09 (Reflected XSS)');\n  87 |     });\n  88 |   }\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:85:57"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:21.585Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-c3b27--img-src-x-onerror-alert-1--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-c3b27--img-src-x-onerror-alert-1--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 67,
+                        "line": 80
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-37c16ad8dfd9c22f1824",
+              "file": "fr05-search.spec.ts",
+              "line": 75,
+              "column": 5
+            },
+            {
+              "title": "FR05-AT21 [edge] gõ thêm nhưng chưa bấm Tìm → dòng kết quả giữ từ khóa đã tìm",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5498,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText('Kết quả tìm kiếm cho:')\nExpected pattern: \u001b[32m/:\\s*iphone$/\u001b[39m\nReceived string:  \u001b[31m\"Kết quả tìm kiếm cho: iphoneX\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('main').getByText('Kết quả tìm kiếm cho:') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText('Kết quả tìm kiếm cho:')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"mb-4 text-gray-600\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Kết quả tìm kiếm cho: iphoneX\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText('Kết quả tìm kiếm cho:')\nExpected pattern: \u001b[32m/:\\s*iphone$/\u001b[39m\nReceived string:  \u001b[31m\"Kết quả tìm kiếm cho: iphoneX\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('main').getByText('Kết quả tìm kiếm cho:') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText('Kết quả tìm kiếm cho:')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"mb-4 text-gray-600\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Kết quả tìm kiếm cho: iphoneX\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:107:29",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 29,
+                          "line": 107
+                        },
+                        "snippet": " \u001b[90m 105 |\u001b[39m     \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mcards)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 106 |\u001b[39m     \u001b[90m// Pattern 6 – regex khớp toàn bộ text\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 107 |\u001b[39m     \u001b[36mawait\u001b[39m expect(home\u001b[33m.\u001b[39mecho)\u001b[33m.\u001b[39mtoHaveText(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(\u001b[32m`:\\\\s*${S.typingWithoutSubmit.submitted}$`\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 108 |\u001b[39m     linkBug(\u001b[32m'BUG-FR05-10 (dòng kết quả bám theo ô input)'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 109 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 110 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 29,
+                            "line": 107
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText('Kết quả tìm kiếm cho:')\nExpected pattern: \u001b[32m/:\\s*iphone$/\u001b[39m\nReceived string:  \u001b[31m\"Kết quả tìm kiếm cho: iphoneX\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('main').getByText('Kết quả tìm kiếm cho:') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText('Kết quả tìm kiếm cho:')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"mb-4 text-gray-600\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Kết quả tìm kiếm cho: iphoneX\"\u001b[22m\n\n\n  105 |     await expect(home.cards).toHaveCount(1);\n  106 |     // Pattern 6 – regex khớp toàn bộ text\n> 107 |     await expect(home.echo).toHaveText(new RegExp(`:\\\\s*${S.typingWithoutSubmit.submitted}$`));\n      |                             ^\n  108 |     linkBug('BUG-FR05-10 (dòng kết quả bám theo ô input)');\n  109 |   });\n  110 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:107:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:32.660Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-257a5--kết-quả-giữ-từ-khóa-đã-tìm-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-257a5--kết-quả-giữ-từ-khóa-đã-tìm-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 29,
+                        "line": 107
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-767f38ad7fdd540f7a7e",
+              "file": "fr05-search.spec.ts",
+              "line": 100,
+              "column": 3
+            },
+            {
+              "title": "FR05-AT24 [negative] API trả HTML lỗi 500 → không render HTML, không lộ lỗi DB",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 10454,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('h1')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('h1') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('h1')\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('h1')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('h1') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('h1')\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:148:43",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 43,
+                          "line": 148
+                        },
+                        "snippet": " \u001b[90m 146 |\u001b[39m     \u001b[90m// Neo dương: trang phải phản ứng với lỗi (hiển thị thông báo lỗi nào đó), không được im lặng.\u001b[39m\n \u001b[90m 147 |\u001b[39m     \u001b[36mawait\u001b[39m expect(errorMessage(page)\u001b[33m,\u001b[39m \u001b[32m'phải có thông báo lỗi cho người dùng'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 148 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 149 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'SQLITE_ERROR'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 150 |\u001b[39m     linkBug(\u001b[32m'BUG-FR05-11 (render HTML lỗi từ server)'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 43,
+                            "line": 148
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('h1')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('h1') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('h1')\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  146 |     // Neo dương: trang phải phản ứng với lỗi (hiển thị thông báo lỗi nào đó), không được im lặng.\n  147 |     await expect(errorMessage(page), 'phải có thông báo lỗi cho người dùng').toBeVisible();\n> 148 |     await expect.soft(page.locator('h1')).toHaveCount(1);\n      |                                           ^\n  149 |     await expect(page.getByText('SQLITE_ERROR')).toHaveCount(0);\n  150 |     linkBug('BUG-FR05-11 (render HTML lỗi từ server)');\n  151 |   });\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:148:43"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 50,
+                            "line": 149
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('SQLITE_ERROR')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByText('SQLITE_ERROR') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('SQLITE_ERROR')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  147 |     await expect(errorMessage(page), 'phải có thông báo lỗi cho người dùng').toBeVisible();\n  148 |     await expect.soft(page.locator('h1')).toHaveCount(1);\n> 149 |     await expect(page.getByText('SQLITE_ERROR')).toHaveCount(0);\n      |                                                  ^\n  150 |     linkBug('BUG-FR05-11 (render HTML lỗi từ server)');\n  151 |   });\n  152 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:149:50"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:38.780Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-1d357-render-HTML-không-lộ-lỗi-DB-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-1d357-render-HTML-không-lộ-lỗi-DB-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 43,
+                        "line": 148
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-75f1aec1bc597e27cd97",
+              "file": "fr05-search.spec.ts",
+              "line": 131,
+              "column": 3
+            },
+            {
+              "title": "FR05-AT26 [edge] API chậm 3000 ms → có chỉ báo loading trong lúc chờ",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 2427,
+                      "error": {
+                        "message": "Error: chỉ báo loading\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first()\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - chỉ báo loading getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first() with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first()\u001b[22m\n",
+                        "stack": "Error: chỉ báo loading\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first()\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - chỉ báo loading getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first() with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first()\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:165:54",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                          "column": 54,
+                          "line": 165
+                        },
+                        "snippet": " \u001b[90m 163 |\u001b[39m       \u001b[33m.\u001b[39mgetByText(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(\u001b[33mS\u001b[39m\u001b[33m.\u001b[39mslowNetwork\u001b[33m.\u001b[39mloadingPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\n \u001b[90m 164 |\u001b[39m       \u001b[33m.\u001b[39mor(home\u001b[33m.\u001b[39mmain\u001b[33m.\u001b[39mlocator(\u001b[32m'[role=\"status\"], [aria-busy=\"true\"], .animate-spin'\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 165 |\u001b[39m     \u001b[36mawait\u001b[39m expect(loading\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m \u001b[32m'chỉ báo loading'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[33mS\u001b[39m\u001b[33m.\u001b[39mslowNetwork\u001b[33m.\u001b[39mdelayMs \u001b[33m-\u001b[39m \u001b[35m1000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 166 |\u001b[39m     linkBug(\u001b[32m'BUG-FR05-12 (không có trạng thái loading)'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 167 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 168 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                            "column": 54,
+                            "line": 165
+                          },
+                          "message": "Error: chỉ báo loading\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first()\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - chỉ báo loading getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first() with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/đang tải|loading/i).or(getByRole('main').locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin')).first()\u001b[22m\n\n\n  163 |       .getByText(new RegExp(S.slowNetwork.loadingPattern, 'i'))\n  164 |       .or(home.main.locator('[role=\"status\"], [aria-busy=\"true\"], .animate-spin'));\n> 165 |     await expect(loading.first(), 'chỉ báo loading').toBeVisible({ timeout: S.slowNetwork.delayMs - 1000 });\n      |                                                      ^\n  166 |     linkBug('BUG-FR05-12 (không có trạng thái loading)');\n  167 |   });\n  168 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts:165:54"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:49.788Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-9973e-ỉ-báo-loading-trong-lúc-chờ-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr05-search-FR-05-Xem-danh-9973e-ỉ-báo-loading-trong-lúc-chờ-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr05-search.spec.ts",
+                        "column": 54,
+                        "line": 165
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "206fbb02621f62aa3e12-a2b2066420f146af5193",
+              "file": "fr05-search.spec.ts",
+              "line": 153,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "fr10-state-machine.spec.ts",
+      "file": "fr10-state-machine.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-10 Order State Machine",
+          "file": "fr10-state-machine.spec.ts",
+          "line": 19,
+          "column": 6,
+          "specs": [
+            {
+              "title": "FR10-AT03 [negative] đơn \"shipping\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-01 (web hiện nút Hủy cho đơn đang giao)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5529,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 51,
+                          "line": 40
+                        },
+                        "snippet": " \u001b[90m 38 |\u001b[39m       \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mstatus(id))\u001b[33m.\u001b[39mtoHaveText(label(tc\u001b[33m.\u001b[39mstate))\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mcancelVisible) \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m       \u001b[36melse\u001b[39m \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m   }\n \u001b[90m 43 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 51,
+                            "line": 40
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  38 |       await expect(profile.status(id)).toHaveText(label(tc.state));\n  39 |       if (tc.cancelVisible) await expect(profile.cancelButton(id)).toBeEnabled();\n> 40 |       else await expect(profile.cancelButton(id)).toHaveCount(0);\n     |                                                   ^\n  41 |     });\n  42 |   }\n  43 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:52.767Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-01 (web hiện nút Hủy cho đơn đang giao)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr10-state-machine-FR-10-O-1321f-G-hiển-thị-trên-trang-Hồ-sơ-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr10-state-machine-FR-10-O-1321f-G-hiển-thị-trên-trang-Hồ-sơ-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 51,
+                        "line": 40
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-3ca10b3c2e47a398bcc4",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT11 [negative] admin: canceled → delivered phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-02 (canceled → delivered được chấp nhận)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 206,
+                      "error": {
+                        "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:58.871Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-02 (canceled → delivered được chấp nhận)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr10-state-machine-FR-10-O-3bb6e--chối-trạng-thái-giữ-nguyên-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-0dc9921f3fda68be14e1",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT16 [negative] user-cancel: shipping → canceled phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-03 (user hủy được đơn shipping)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 209,
+                      "error": {
+                        "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:27:59.510Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-03 (user hủy được đơn shipping)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr10-state-machine-FR-10-O-d38da--chối-trạng-thái-giữ-nguyên-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-b5eeb36de4cc0cda49f7",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT17 [negative] user-on-admin-api: pending → confirmed phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-04 (API admin không kiểm tra role)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 202,
+                      "error": {
+                        "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:28:00.169Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-04 (API admin không kiểm tra role)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr10-state-machine-FR-10-O-6ee34--chối-trạng-thái-giữ-nguyên-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-34b148b8b466aa6b00ad",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "fr18-admin-orders.spec.ts",
+      "file": "fr18-admin-orders.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-18 Quản lý đơn hàng (Admin)",
+          "file": "fr18-admin-orders.spec.ts",
+          "line": 17,
+          "column": 6,
+          "specs": [
+            {
+              "title": "FR18-AT06 [negative] đơn \"canceled\" chỉ có nút hợp lệ: (không có nút)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR18-01 (đơn Đã hủy có nút \"Đánh dấu Đã giao\")"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5603,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Đánh dấu Đã giao\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Đánh dấu Đã giao\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:56:45",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                          "column": 45,
+                          "line": 56
+                        },
+                        "snippet": " \u001b[90m 54 |\u001b[39m       \u001b[90m// Fix review: neo vào ô trạng thái trước → toHaveText([]) không còn pass giả khi dòng chưa render.\u001b[39m\n \u001b[90m 55 |\u001b[39m       \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mrow(id))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 56 |\u001b[39m       \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mactionButtons(id))\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mbuttons)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 57 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m   }\n \u001b[90m 59 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 45,
+                            "line": 56
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Đánh dấu Đã giao\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\n\n  54 |       // Fix review: neo vào ô trạng thái trước → toHaveText([]) không còn pass giả khi dòng chưa render.\n  55 |       await expect(admin.row(id)).toBeVisible();\n> 56 |       await expect(admin.actionButtons(id)).toHaveText(tc.buttons);\n     |                                             ^\n  57 |     });\n  58 |   }\n  59 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:56:45"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:28:00.805Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-01 (đơn Đã hủy có nút \"Đánh dấu Đã giao\")"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-5be17-có-nút-hợp-lệ-không-có-nút--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-5be17-có-nút-hợp-lệ-không-có-nút--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                        "column": 45,
+                        "line": 56
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-193c1fc9347c1f3de449",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 50,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT18 [negative] địa chỉ \"<img src=x onerror=alert('XSS')>\" hiển thị \"<img src=x onerror=alert('XSS')>\" (an toàn)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 10562,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"<img src=x onerror=alert('XSS')>\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"<img src=x onerror=alert('XSS')>\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:91:52",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                          "column": 52,
+                          "line": 91
+                        },
+                        "snippet": " \u001b[90m 89 |\u001b[39m       \u001b[36mconst\u001b[39m admin \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mAdminOrdersPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m       \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mgotoOrders()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'address'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mexpectedText)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mforbiddenSelector) {\n \u001b[90m 93 |\u001b[39m         \u001b[90m// Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\u001b[39m\n \u001b[90m 94 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'address'\u001b[39m)\u001b[33m.\u001b[39mlocator(tc\u001b[33m.\u001b[39mforbiddenSelector))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 52,
+                            "line": 91
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"<img src=x onerror=alert('XSS')>\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  89 |       const admin = new AdminOrdersPage(page);\n  90 |       await admin.gotoOrders();\n> 91 |       await expect.soft(admin.cell(id, 'address')).toHaveText(tc.expectedText);\n     |                                                    ^\n  92 |       if (tc.forbiddenSelector) {\n  93 |         // Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\n  94 |         await expect.soft(admin.cell(id, 'address').locator(tc.forbiddenSelector)).toHaveCount(0);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:91:52"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 84,
+                            "line": 94
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('img') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('img')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  92 |       if (tc.forbiddenSelector) {\n  93 |         // Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\n> 94 |         await expect.soft(admin.cell(id, 'address').locator(tc.forbiddenSelector)).toHaveCount(0);\n     |                                                                                    ^\n  95 |       }\n  96 |       await page.waitForLoadState('networkidle');\n  97 |       expect(dialogs, 'không có alert do XSS').toEqual([]);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:94:84"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 48,
+                            "line": 97
+                          },
+                          "message": "Error: không có alert do XSS\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"XSS\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   95 |       }\n   96 |       await page.waitForLoadState('networkidle');\n>  97 |       expect(dialogs, 'không có alert do XSS').toEqual([]);\n      |                                                ^\n   98 |     });\n   99 |   }\n  100 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:97:48"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:28:06.984Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-fa5b1--onerror-alert-XSS-an-toàn--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-fa5b1--onerror-alert-XSS-an-toàn--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                        "column": 52,
+                        "line": 91
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-3d2da7086cac5e2eb372",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 84,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT21 [negative] token user đặt vào adminToken không được xem danh sách đơn",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR18-03 (role chỉ kiểm tra ở client / API admin không kiểm tra role)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5951,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Email')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Email') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Email')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Email')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Email') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Email')\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:118:50",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                          "column": 50,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 117 |\u001b[39m     \u001b[90m// Mong đợi: bị đẩy về form đăng nhập; không thấy dữ liệu đơn hàng.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Email'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\n \u001b[90m 121 |\u001b[39m   test\u001b[33m.\u001b[39mdescribe(() \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 50,
+                            "line": 118
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Email')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Email') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Email')\u001b[22m\n\n\n  116 |     await page.waitForLoadState('networkidle');\n  117 |     // Mong đợi: bị đẩy về form đăng nhập; không thấy dữ liệu đơn hàng.\n> 118 |     await expect(page.getByPlaceholder('Email')).toBeVisible();\n      |                                                  ^\n  119 |   });\n  120 |\n  121 |   test.describe(() => {\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:118:50"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:28:18.107Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-03 (role chỉ kiểm tra ở client / API admin không kiểm tra role)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-40b2b-hông-được-xem-danh-sách-đơn-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-40b2b-hông-được-xem-danh-sách-đơn-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                        "column": 50,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-e211f5136f4edb00db6f",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 112,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 121,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "FR18-AT22 [edge] locale en-US vẫn hiển thị \"30.500.000 ₫\"",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-04 (định dạng tiền phụ thuộc locale trình duyệt)"
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 18,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 586,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"30\u001b[7m.\u001b[27m500\u001b[7m.\u001b[27m000 ₫\"\u001b[39m\nReceived: \u001b[31m\"30\u001b[7m,\u001b[27m500\u001b[7m,\u001b[27m000 ₫\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"30\u001b[7m.\u001b[27m500\u001b[7m.\u001b[27m000 ₫\"\u001b[39m\nReceived: \u001b[31m\"30\u001b[7m,\u001b[27m500\u001b[7m,\u001b[27m000 ₫\"\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:127:65",
+                            "location": {
+                              "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                              "column": 65,
+                              "line": 127
+                            },
+                            "snippet": " \u001b[90m 125 |\u001b[39m       \u001b[36mconst\u001b[39m admin \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mAdminOrdersPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 126 |\u001b[39m       \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mgotoOrders()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 127 |\u001b[39m       expect(norm(\u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'total'\u001b[39m)\u001b[33m.\u001b[39mtextContent()))\u001b[33m.\u001b[39mtoBe(data\u001b[33m.\u001b[39menglishLocale\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 128 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 130 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                                "column": 65,
+                                "line": 127
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"30\u001b[7m.\u001b[27m500\u001b[7m.\u001b[27m000 ₫\"\u001b[39m\nReceived: \u001b[31m\"30\u001b[7m,\u001b[27m500\u001b[7m,\u001b[27m000 ₫\"\u001b[39m\n\n  125 |       const admin = new AdminOrdersPage(page);\n  126 |       await admin.gotoOrders();\n> 127 |       expect(norm(await admin.cell(id, 'total').textContent())).toBe(data.englishLocale.expected);\n      |                                                                 ^\n  128 |     });\n  129 |   });\n  130 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:127:65"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T11:28:24.611Z",
+                          "annotations": [
+                            {
+                              "type": "bug",
+                              "description": "BUG-FR18-04 (định dạng tiền phụ thuộc locale trình duyệt)"
+                            }
+                          ],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-3631e--vẫn-hiển-thị-30-500-000-₫--chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "D:\\University\\Testing\\HW04\\tests\\evidence-results\\fr18-admin-orders-FR-18-Qu-3631e--vẫn-hiển-thị-30-500-000-₫--chromium\\error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 65,
+                            "line": 127
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "e96967242df1f59b6a71-32ef96d59ee1a48ae276",
+                  "file": "fr18-admin-orders.spec.ts",
+                  "line": 123,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T11:26:33.491Z",
+    "duration": 111865.314,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 19,
+    "flaky": 0
+  }
+}

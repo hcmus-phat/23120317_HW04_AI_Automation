@@ -3,3 +3,4 @@ node_modules/
 tests/test-results/
 *.log
 .playwright-artifacts/
+tests/evidence-results/

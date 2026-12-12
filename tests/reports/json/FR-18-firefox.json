@@ -1,0 +1,1384 @@
+{
+  "config": {
+    "argv": [
+      "C:\\dev\\nodejs\\node.exe",
+      "D:\\University\\Testing\\HW04\\tests\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "specs/fr18-admin-orders.spec.ts",
+      "--project=firefox"
+    ],
+    "configFile": "D:\\University\\Testing\\HW04\\tests\\playwright.config.ts",
+    "rootDir": "D:/University/Testing/HW04/tests/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120317",
+      "Run at (ISO)": "2026-12-12T11:23:19.079Z",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:23:19.079Z",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:23:19.079Z",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:23:19.079Z",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\University\\Testing\\HW04\\tests\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:23:19.079Z",
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "snapshotDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "locale": "vi-VN",
+          "screenshot": "on",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/FR-18-firefox",
+          "open": "never",
+          "title": "Run by: 23120317 · 2026-12-12T11:23:19.079Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/FR-18-firefox.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr18-admin-orders.spec.ts",
+      "file": "fr18-admin-orders.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-18 Quản lý đơn hàng (Admin)",
+          "file": "fr18-admin-orders.spec.ts",
+          "line": 17,
+          "column": 6,
+          "specs": [
+            {
+              "title": "FR18-AT01 [positive] admin xem đơn của tất cả user: người đặt, tổng tiền, địa chỉ, trạng thái",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3584,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:19.568Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-1a3fa-ổng-tiền-địa-chỉ-trạng-thái-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-75b868e01644a31cbf5a",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "FR18-AT02 [positive] đơn \"pending\" chỉ có nút hợp lệ: Xác nhận, Hủy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2810,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:23.645Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-a8c0d--có-nút-hợp-lệ-Xác-nhận-Hủy-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-fe7d1a583826f04c5347",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 50,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT03 [positive] đơn \"confirmed\" chỉ có nút hợp lệ: Giao hàng, Hủy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2758,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:26.460Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-50f60-có-nút-hợp-lệ-Giao-hàng-Hủy-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-60d41a59e6130c8af6b6",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 50,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT04 [positive] đơn \"shipping\" chỉ có nút hợp lệ: Hoàn thành",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2894,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:29.222Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-a00eb-hỉ-có-nút-hợp-lệ-Hoàn-thành-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-6386b9c688aed70f2855",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 50,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT05 [edge] đơn \"delivered\" chỉ có nút hợp lệ: (không có nút)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2818,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:32.120Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-5cfce-có-nút-hợp-lệ-không-có-nút--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-8597fdfb299ee8249e52",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 50,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT06 [negative] đơn \"canceled\" chỉ có nút hợp lệ: (không có nút)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR18-01 (đơn Đã hủy có nút \"Đánh dấu Đã giao\")"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7843,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Đánh dấu Đã giao\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Đánh dấu Đã giao\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:56:45",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                          "column": 45,
+                          "line": 56
+                        },
+                        "snippet": " \u001b[90m 54 |\u001b[39m       \u001b[90m// Fix review: neo vào ô trạng thái trước → toHaveText([]) không còn pass giả khi dòng chưa render.\u001b[39m\n \u001b[90m 55 |\u001b[39m       \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mrow(id))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 56 |\u001b[39m       \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mactionButtons(id))\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mbuttons)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 57 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m   }\n \u001b[90m 59 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 45,
+                            "line": 56
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Đánh dấu Đã giao\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(5).getByRole('button')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\n\n  54 |       // Fix review: neo vào ô trạng thái trước → toHaveText([]) không còn pass giả khi dòng chưa render.\n  55 |       await expect(admin.row(id)).toBeVisible();\n> 56 |       await expect(admin.actionButtons(id)).toHaveText(tc.buttons);\n     |                                             ^\n  57 |     });\n  58 |   }\n  59 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:56:45"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:34.942Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-01 (đơn Đã hủy có nút \"Đánh dấu Đã giao\")"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-5be17-có-nút-hợp-lệ-không-có-nút--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-5be17-có-nút-hợp-lệ-không-có-nút--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                        "column": 45,
+                        "line": 56
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-9f01f7b39f62b87ba855",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 50,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT07 [positive] bấm \"Xác nhận\" ở đơn \"pending\" → \"Đã xác nhận\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3639,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:43.579Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-e51ed--đơn-pending-→-Đã-xác-nhận--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-71912181d8c206464098",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 61,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT08 [positive] bấm \"Hủy\" ở đơn \"pending\" → \"Đã hủy\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2848,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:47.684Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-c2160-Hủy-ở-đơn-pending-→-Đã-hủy--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-1bf98dc772bc1176bbb1",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 61,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT09 [positive] bấm \"Giao hàng\" ở đơn \"confirmed\" → \"Đang giao\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2899,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:50.538Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-2145c--đơn-confirmed-→-Đang-giao--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-75f22260c45666446a06",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 61,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT10 [positive] bấm \"Hủy\" ở đơn \"confirmed\" → \"Đã hủy\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2874,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:53.441Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-504e6-y-ở-đơn-confirmed-→-Đã-hủy--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-a79d6e060d898321cb00",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 61,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT11 [positive] bấm \"Hoàn thành\" ở đơn \"shipping\" → \"Đã giao\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2908,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:56.318Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-aa90e-h-ở-đơn-shipping-→-Đã-giao--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-7bdac033d1861db36c11",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 61,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT12 [edge] BVA tổng tiền 1 hiển thị \"1 ₫\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2776,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:23:59.230Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-c6b91-A-tổng-tiền-1-hiển-thị-1-₫--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-6780a33430beb4de8ce9",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 74,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT13 [edge] BVA tổng tiền 999 hiển thị \"999 ₫\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2742,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:02.009Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-ab36b-ng-tiền-999-hiển-thị-999-₫--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-fae42f800eca42c2a9a3",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 74,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT14 [edge] BVA tổng tiền 1000 hiển thị \"1.000 ₫\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2731,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:04.754Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-f0c2e-tiền-1000-hiển-thị-1-000-₫--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-af7afa19e23c54b3c71b",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 74,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT15 [edge] BVA tổng tiền 1000001 hiển thị \"1.000.001 ₫\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2733,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:07.490Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-bb399-00001-hiển-thị-1-000-001-₫--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-f48c0f746571140f9064",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 74,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT16 [edge] địa chỉ \"A\" hiển thị \"A\" (an toàn)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3719,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:10.227Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-b63d8-a-chỉ-A-hiển-thị-A-an-toàn--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-c9eb879457f97756a03c",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 84,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT17 [negative] địa chỉ \"<b>BOLD</b>\" hiển thị \"<b>BOLD</b>\" (an toàn)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 12805,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"\u001b[7m<b>\u001b[27mBOLD\u001b[7m</b>\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"BOLD\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"BOLD\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"\u001b[7m<b>\u001b[27mBOLD\u001b[7m</b>\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"BOLD\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"BOLD\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:91:52",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                          "column": 52,
+                          "line": 91
+                        },
+                        "snippet": " \u001b[90m 89 |\u001b[39m       \u001b[36mconst\u001b[39m admin \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mAdminOrdersPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m       \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mgotoOrders()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'address'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mexpectedText)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mforbiddenSelector) {\n \u001b[90m 93 |\u001b[39m         \u001b[90m// Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\u001b[39m\n \u001b[90m 94 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'address'\u001b[39m)\u001b[33m.\u001b[39mlocator(tc\u001b[33m.\u001b[39mforbiddenSelector))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 52,
+                            "line": 91
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"\u001b[7m<b>\u001b[27mBOLD\u001b[7m</b>\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"BOLD\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"BOLD\"\u001b[22m\n\n\n  89 |       const admin = new AdminOrdersPage(page);\n  90 |       await admin.gotoOrders();\n> 91 |       await expect.soft(admin.cell(id, 'address')).toHaveText(tc.expectedText);\n     |                                                    ^\n  92 |       if (tc.forbiddenSelector) {\n  93 |         // Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\n  94 |         await expect.soft(admin.cell(id, 'address').locator(tc.forbiddenSelector)).toHaveCount(0);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:91:52"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 84,
+                            "line": 94
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('b')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('b') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('b')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  92 |       if (tc.forbiddenSelector) {\n  93 |         // Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\n> 94 |         await expect.soft(admin.cell(id, 'address').locator(tc.forbiddenSelector)).toHaveCount(0);\n     |                                                                                    ^\n  95 |       }\n  96 |       await page.waitForLoadState('networkidle');\n  97 |       expect(dialogs, 'không có alert do XSS').toEqual([]);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:94:84"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:13.949Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-e6a90--hiển-thị-b-BOLD-b-an-toàn--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-e6a90--hiển-thị-b-BOLD-b-an-toàn--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                        "column": 52,
+                        "line": 91
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-97945801a2f397e3884b",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 84,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT18 [negative] địa chỉ \"<img src=x onerror=alert('XSS')>\" hiển thị \"<img src=x onerror=alert('XSS')>\" (an toàn)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13576,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"<img src=x onerror=alert('XSS')>\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"<img src=x onerror=alert('XSS')>\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:91:52",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                          "column": 52,
+                          "line": 91
+                        },
+                        "snippet": " \u001b[90m 89 |\u001b[39m       \u001b[36mconst\u001b[39m admin \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mAdminOrdersPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m       \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mgotoOrders()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'address'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tc\u001b[33m.\u001b[39mexpectedText)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mforbiddenSelector) {\n \u001b[90m 93 |\u001b[39m         \u001b[90m// Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\u001b[39m\n \u001b[90m 94 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'address'\u001b[39m)\u001b[33m.\u001b[39mlocator(tc\u001b[33m.\u001b[39mforbiddenSelector))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 52,
+                            "line": 91
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\nExpected: \u001b[32m\"<img src=x onerror=alert('XSS')>\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3 font-mono text-sm\">…</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  89 |       const admin = new AdminOrdersPage(page);\n  90 |       await admin.gotoOrders();\n> 91 |       await expect.soft(admin.cell(id, 'address')).toHaveText(tc.expectedText);\n     |                                                    ^\n  92 |       if (tc.forbiddenSelector) {\n  93 |         // Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\n  94 |         await expect.soft(admin.cell(id, 'address').locator(tc.forbiddenSelector)).toHaveCount(0);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:91:52"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 84,
+                            "line": 94
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('img') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').locator('tbody').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('cell').nth(3).locator('img')\u001b[22m\n\u001b[2m    13 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  92 |       if (tc.forbiddenSelector) {\n  93 |         // Fix review: v1 không dùng forbiddenSelector trong data → không phát hiện phần tử bị chèn.\n> 94 |         await expect.soft(admin.cell(id, 'address').locator(tc.forbiddenSelector)).toHaveCount(0);\n     |                                                                                    ^\n  95 |       }\n  96 |       await page.waitForLoadState('networkidle');\n  97 |       expect(dialogs, 'không có alert do XSS').toEqual([]);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:94:84"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 48,
+                            "line": 97
+                          },
+                          "message": "Error: không có alert do XSS\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"XSS\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   95 |       }\n   96 |       await page.waitForLoadState('networkidle');\n>  97 |       expect(dialogs, 'không có alert do XSS').toEqual([]);\n      |                                                ^\n   98 |     });\n   99 |   }\n  100 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:97:48"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:27.521Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-02 (Stored XSS ở cột Địa chỉ)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-fa5b1--onerror-alert-XSS-an-toàn--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-fa5b1--onerror-alert-XSS-an-toàn--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                        "column": 52,
+                        "line": 91
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-7d7d691663af34331a56",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 84,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT19 [edge] địa chỉ null hiển thị \"Chưa cập nhật\" (an toàn)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3977,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:42.443Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-cafaf--thị-Chưa-cập-nhật-an-toàn--firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-4731856d9b655c1e539b",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 84,
+              "column": 5
+            },
+            {
+              "title": "FR18-AT20 [negative] user thường đăng nhập Web Admin bị từ chối",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2817,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:46.910Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-43d39-g-nhập-Web-Admin-bị-từ-chối-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-54f2ec123d37386d30b8",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 101,
+              "column": 3
+            },
+            {
+              "title": "FR18-AT21 [negative] token user đặt vào adminToken không được xem danh sách đơn",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR18-03 (role chỉ kiểm tra ở client / API admin không kiểm tra role)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8143,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Email')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Email') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Email')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Email')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Email') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Email')\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:118:50",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                          "column": 50,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 117 |\u001b[39m     \u001b[90m// Mong đợi: bị đẩy về form đăng nhập; không thấy dữ liệu đơn hàng.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Email'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\n \u001b[90m 121 |\u001b[39m   test\u001b[33m.\u001b[39mdescribe(() \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 50,
+                            "line": 118
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Email')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Email') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Email')\u001b[22m\n\n\n  116 |     await page.waitForLoadState('networkidle');\n  117 |     // Mong đợi: bị đẩy về form đăng nhập; không thấy dữ liệu đơn hàng.\n> 118 |     await expect(page.getByPlaceholder('Email')).toBeVisible();\n      |                                                  ^\n  119 |   });\n  120 |\n  121 |   test.describe(() => {\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:118:50"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:24:49.731Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-03 (role chỉ kiểm tra ở client / API admin không kiểm tra role)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-40b2b-hông-được-xem-danh-sách-đơn-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-40b2b-hông-được-xem-danh-sách-đơn-firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                        "column": 50,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-60793861da5f4af7bb11",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 112,
+              "column": 3
+            },
+            {
+              "title": "FR18-AT24 [negative] tên người đặt chứa HTML hiển thị nguyên văn",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3503,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:25:03.420Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-384d2-ứa-HTML-hiển-thị-nguyên-văn-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-184c557a35971556fbe5",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 131,
+              "column": 3
+            },
+            {
+              "title": "FR18-AT23 [edge] danh sách cũ: user đã tự hủy, admin bấm \"Xác nhận\" → báo lỗi, đơn hiển thị Đã hủy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "Sau lỗi, UI vẫn hiển thị \"Chờ xác nhận\" thay vì \"Đã hủy\" (không tự làm mới)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2877,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:25:07.380Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "Sau lỗi, UI vẫn hiển thị \"Chờ xác nhận\" thay vì \"Đã hủy\" (không tự làm mới)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-2500a-báo-lỗi-đơn-hiển-thị-Đã-hủy-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e96967242df1f59b6a71-3f878d387bf47387a835",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 142,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "",
+              "file": "fr18-admin-orders.spec.ts",
+              "line": 121,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "FR18-AT22 [edge] locale en-US vẫn hiển thị \"30.500.000 ₫\"",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR18-04 (định dạng tiền phụ thuộc locale trình duyệt)"
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "firefox",
+                      "projectName": "firefox",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 3528,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"30\u001b[7m.\u001b[27m500\u001b[7m.\u001b[27m000 ₫\"\u001b[39m\nReceived: \u001b[31m\"30\u001b[7m,\u001b[27m500\u001b[7m,\u001b[27m000 ₫\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"30\u001b[7m.\u001b[27m500\u001b[7m.\u001b[27m000 ₫\"\u001b[39m\nReceived: \u001b[31m\"30\u001b[7m,\u001b[27m500\u001b[7m,\u001b[27m000 ₫\"\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:127:65",
+                            "location": {
+                              "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                              "column": 65,
+                              "line": 127
+                            },
+                            "snippet": " \u001b[90m 125 |\u001b[39m       \u001b[36mconst\u001b[39m admin \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mAdminOrdersPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 126 |\u001b[39m       \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mgotoOrders()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 127 |\u001b[39m       expect(norm(\u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mcell(id\u001b[33m,\u001b[39m \u001b[32m'total'\u001b[39m)\u001b[33m.\u001b[39mtextContent()))\u001b[33m.\u001b[39mtoBe(data\u001b[33m.\u001b[39menglishLocale\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 128 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 130 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                                "column": 65,
+                                "line": 127
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"30\u001b[7m.\u001b[27m500\u001b[7m.\u001b[27m000 ₫\"\u001b[39m\nReceived: \u001b[31m\"30\u001b[7m,\u001b[27m500\u001b[7m,\u001b[27m000 ₫\"\u001b[39m\n\n  125 |       const admin = new AdminOrdersPage(page);\n  126 |       await admin.gotoOrders();\n> 127 |       expect(norm(await admin.cell(id, 'total').textContent())).toBe(data.englishLocale.expected);\n      |                                                                 ^\n  128 |     });\n  129 |   });\n  130 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts:127:65"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T11:24:58.636Z",
+                          "annotations": [
+                            {
+                              "type": "bug",
+                              "description": "BUG-FR18-04 (định dạng tiền phụ thuộc locale trình duyệt)"
+                            }
+                          ],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-3631e--vẫn-hiển-thị-30-500-000-₫--firefox\\test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr18-admin-orders-FR-18-Qu-3631e--vẫn-hiển-thị-30-500-000-₫--firefox\\error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr18-admin-orders.spec.ts",
+                            "column": 65,
+                            "line": 127
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "e96967242df1f59b6a71-258cce3e4d83b80993d3",
+                  "file": "fr18-admin-orders.spec.ts",
+                  "line": 123,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T11:23:19.084Z",
+    "duration": 111518.07800000001,
+    "expected": 19,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

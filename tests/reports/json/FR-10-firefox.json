@@ -1,0 +1,1049 @@
+{
+  "config": {
+    "argv": [
+      "C:\\dev\\nodejs\\node.exe",
+      "D:\\University\\Testing\\HW04\\tests\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "specs/fr10-state-machine.spec.ts",
+      "--project=firefox"
+    ],
+    "configFile": "D:\\University\\Testing\\HW04\\tests\\playwright.config.ts",
+    "rootDir": "D:/University/Testing/HW04/tests/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120317",
+      "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\University\\Testing\\HW04\\tests\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "snapshotDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "locale": "vi-VN",
+          "screenshot": "on",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/FR-10-firefox",
+          "open": "never",
+          "title": "Run by: 23120317 · 2026-12-12T11:21:30.974Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/FR-10-firefox.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr10-state-machine.spec.ts",
+      "file": "fr10-state-machine.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-10 Order State Machine",
+          "file": "fr10-state-machine.spec.ts",
+          "line": 19,
+          "column": 6,
+          "specs": [
+            {
+              "title": "FR10-AT01 [positive] đơn \"pending\" – nút Hủy đơn hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3391,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:31.484Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-f21fe-n-hiển-thị-trên-trang-Hồ-sơ-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-e2578c5044cd558f18aa",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT02 [positive] đơn \"confirmed\" – nút Hủy đơn hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2739,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:35.346Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-fd6c3-n-hiển-thị-trên-trang-Hồ-sơ-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-4d468e37a4ad56079f40",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT03 [negative] đơn \"shipping\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-01 (web hiện nút Hủy cho đơn đang giao)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7785,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 51,
+                          "line": 40
+                        },
+                        "snippet": " \u001b[90m 38 |\u001b[39m       \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mstatus(id))\u001b[33m.\u001b[39mtoHaveText(label(tc\u001b[33m.\u001b[39mstate))\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mcancelVisible) \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m       \u001b[36melse\u001b[39m \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m   }\n \u001b[90m 43 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 51,
+                            "line": 40
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  38 |       await expect(profile.status(id)).toHaveText(label(tc.state));\n  39 |       if (tc.cancelVisible) await expect(profile.cancelButton(id)).toBeEnabled();\n> 40 |       else await expect(profile.cancelButton(id)).toHaveCount(0);\n     |                                                   ^\n  41 |     });\n  42 |   }\n  43 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:38.091Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-01 (web hiện nút Hủy cho đơn đang giao)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-1321f-G-hiển-thị-trên-trang-Hồ-sơ-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-1321f-G-hiển-thị-trên-trang-Hồ-sơ-firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 51,
+                        "line": 40
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-3b3d66747154e602d5f2",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT04 [negative] đơn \"delivered\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3481,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:46.620Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-22599-G-hiển-thị-trên-trang-Hồ-sơ-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-a11bde2aac1052e79fb4",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT05 [negative] đơn \"canceled\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2743,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:50.592Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-3178d-G-hiển-thị-trên-trang-Hồ-sơ-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-1f59e1f2bf720af97e83",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT06 [positive] user bấm \"Hủy đơn\" với đơn \"pending\" → đơn thành Đã hủy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2935,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:53.338Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-27d08--pending-→-đơn-thành-Đã-hủy-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-bee6c3a0a4642c1050c8",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 45,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT07 [positive] user bấm \"Hủy đơn\" với đơn \"confirmed\" → đơn thành Đã hủy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2893,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:56.278Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-6f995-onfirmed-→-đơn-thành-Đã-hủy-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-3b2d63e8f7aa032951a5",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 45,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT08 [positive] admin chuyển pending → confirmed → shipping → delivered trên giao diện, user thấy \"Đã giao\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5543,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:21:59.176Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-e98ff-iao-diện-user-thấy-Đã-giao--firefox\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-e98ff-iao-diện-user-thấy-Đã-giao--firefox\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-46fd464c8301b99bdb1b",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 60,
+              "column": 3
+            },
+            {
+              "title": "FR10-AT09 [edge] trang Hồ sơ mở sẵn, đơn đã sang delivered → bấm Hủy phải báo lỗi, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2905,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:04.724Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-6d438-o-lỗi-trạng-thái-giữ-nguyên-firefox\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-22d1a33103ed11db704d",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "FR10-AT18 [negative] user-cancel với token \"none\" → 401, trạng thái giữ pending",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 155,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:07.632Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-c686a21676662fa5b6fb",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 98,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT19 [negative] admin-status với token \"Bearer abc.def.ghi\" → 403, trạng thái giữ pending",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 154,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:07.790Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-539201ca3a9a7992cb38",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 98,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT10 [negative] admin: delivered → canceled phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 177,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:07.946Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-53d252e961e0ff48a6ea",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT11 [negative] admin: canceled → delivered phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-02 (canceled → delivered được chấp nhận)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 155,
+                      "error": {
+                        "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:08.125Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-02 (canceled → delivered được chấp nhận)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-3bb6e--chối-trạng-thái-giữ-nguyên-firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-b67231265006a643d140",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT12 [negative] admin: pending → shipping phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 220,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:09.076Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-7eb1e7e053e794775029",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT13 [negative] admin: shipping → confirmed phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 181,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:09.319Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-1d3eba9cbf2412b65783",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT14 [edge] admin: pending → pending phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 163,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:09.503Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-7288ed76c7e2e4aadd3e",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT15 [edge] admin: pending → CONFIRMED phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 156,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:09.668Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-739d0a70cda4302890f4",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT16 [negative] user-cancel: shipping → canceled phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-03 (user hủy được đơn shipping)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 157,
+                      "error": {
+                        "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:09.826Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-03 (user hủy được đơn shipping)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-d38da--chối-trạng-thái-giữ-nguyên-firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-bab51e2c2fa36c09f4f0",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT17 [negative] user-on-admin-api: pending → confirmed phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-04 (API admin không kiểm tra role)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 198,
+                      "error": {
+                        "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:10.403Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-04 (API admin không kiểm tra role)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-6ee34--chối-trạng-thái-giữ-nguyên-firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-2710b1f619c91d909cf4",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T11:21:30.979Z",
+    "duration": 39662.928,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

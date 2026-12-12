@@ -1,0 +1,171 @@
+9ec4f31 2026-12-12 18:13:14 +0700 hcmus-phat
+    FR-05: fix vacuous pass of AT24 on WebKit – CORS header on mocked 500, wait for mocked response, positive error-message anchor
+
+ tests/specs/fr05-search.spec.ts  | 17 +++++++++++--
+ tests/tools/build-docs.mjs       | 38 +++++++++++++++++++++++++++++
+ tests/tools/build-mapping.mjs    | 48 +++++++++++++++++++++++++++++++++++++
+ tests/tools/capture-evidence.mjs | 33 +++++++++++++++++++++++++
+ tests/tools/summarize.mjs        | 52 ++++++++++++++++++++++++++++++++++++++++
+ 5 files changed, 186 insertions(+), 2 deletions(-)
+e33f189 2026-12-12 17:47:14 +0700 hcmus-phat
+    FR-18: add AT24 – HTML in customer name must render as text
+
+ tests/data/fr18-admin-orders.json     | 272 ++++++++++++++++++++++++++++------
+ tests/specs/fr18-admin-orders.spec.ts |  11 ++
+ 2 files changed, 239 insertions(+), 44 deletions(-)
+af327b6 2026-12-12 17:47:14 +0700 hcmus-phat
+    FR-10: add auth-guard cases AT18 (no token → 401) and AT19 (forged token → 403)
+
+ tests/data/fr10-state-machine.json     |  18 +++
+ tests/specs/fr10-state-machine.spec.ts | 236 +++++++++++++++++----------------
+ 2 files changed, 142 insertions(+), 112 deletions(-)
+873ac94 2026-12-12 17:47:14 +0700 hcmus-phat
+    FR-05: automate HW02 DT25 – loading indicator under 3 s network delay (AT26)
+
+ tests/data/fr05-display.json    | 152 +++++++++++++++----
+ tests/specs/fr05-search.spec.ts | 316 +++++++++++++++++++++-------------------
+ 2 files changed, 292 insertions(+), 176 deletions(-)
+95d3b09 2026-12-12 17:40:12 +0700 hcmus-phat
+    Tooling: 9-run matrix runner (3 features x 3 browsers), JSON results, report screenshot helper
+
+ tests/playwright.config.ts                         |   64 +-
+ .../004343dc091b6a4d8eff27bbae6f09d5bb84dc39.png   |  Bin 0 -> 30158 bytes
+ .../0b7eeb4caf46f9331a6ed924e5a3999e2ef35a52.png   |  Bin 0 -> 56773 bytes
+ .../0d1e39acbbd82029b1e8dd268d07e0f830afe075.md    |  244 +++
+ .../0f990d60aecedd63716e4ff5308448e274477df1.png   |  Bin 0 -> 23832 bytes
+ .../16f4f741cf854837eb47e1b0976d0947228e7347.md    |  196 ++
+ .../2d7e201d0bc3beb01c4f2c0958ced439843306c2.md    |  244 +++
+ .../337f7d2f20743c233ebb46e23918b77d0e10a30a.png   |  Bin 0 -> 16127 bytes
+ .../424fc52e385240c4a91b564bba2bc17c55657d53.md    |  209 +++
+ .../4423bd6b5d71a059f01d868763c03e0b32ad1443.png   |  Bin 0 -> 16831 bytes
+ .../45e55381fcf0814d380997f4f5184d55edfa643a.md    |  208 +++
+ .../58f567652ded612549cf296ac279baf090809ca5.png   |  Bin 0 -> 24948 bytes
+ .../5a2d021fdf134b3f48e333cb7f7add81dab6bbf6.png   |  Bin 0 -> 18141 bytes
+ .../5dc85cbb3229a5181c5abb5c26fb633edf35842c.md    |  196 ++
+ .../66341815578b1c679cab8ad49f2c4c5a40e4f02d.png   |  Bin 0 -> 16195 bytes
+ .../67b35e3df7cf36657954716a7d36714f988142b5.md    |  383 ++++
+ .../6de2123e7fbfa6ccbfa9a432cc504c3aef1e6c31.md    |  196 ++
+ .../6f6a1681e2bca382d320a30e415d5bb7a16a3e8e.png   |  Bin 0 -> 14719 bytes
+ .../7840814c05679f948d5b95d9bdf5dd378c614014.png   |  Bin 0 -> 56432 bytes
+ .../79b33e8fae078229583a6e903e76b3426f5aeba3.md    |  244 +++
+ .../8a15dfb355431146ea0e09eda82eaf7cf94ff651.md    |  233 +++
+ .../8c87303e2dd719d4c950dbbc088aba693ffee705.md    |  238 +++
+ .../8d50a380a925212a44c508bb874aff7ea6e80300.md    |  238 +++
+ .../9134c321f5f523ee716b65a240fc74383d408973.png   |  Bin 0 -> 17714 bytes
+ .../94eed8bc51019a1c1c228331240c975d772e40f0.png   |  Bin 0 -> 24816 bytes
+ .../9eee8794fe4dc557c85ef60e86ba18d41b5be4db.md    |  192 ++
+ .../a5d8dc946df14f0609222ecca979f6780e67dffa.png   |  Bin 0 -> 16712 bytes
+ .../a980d078497130735b3812191d05e2d0b59a2a0b.md    |  225 +++
+ .../b627ff09d3897b45fbe8f788eb24340b75576ae1.png   |  Bin 0 -> 48330 bytes
+ .../bb1e008066f92cb899a4b47cc0411eaadc6c0a9e.png   |  Bin 0 -> 16218 bytes
+ .../ccf5819124bf6fcc0d1d4f9d1276b37788f86330.md    |  221 +++
+ .../cd81032e49914d36616674b393b297d663eec81d.md    |  193 ++
+ .../d44daae5146b85e69d0dfa84aa36747c36a8521f.md    |  177 ++
+ .../d667f103329c20093059af8ec8fac31d5e2d373f.md    |  185 ++
+ .../da53ad54d2b7d50f3eb5212bb0cecdaaf88430fc.png   |  Bin 0 -> 57071 bytes
+ .../dc3ec6976ce49d72d2a07e36dfa48d009927edba.png   |  Bin 0 -> 33292 bytes
+ .../de9420d68d2061faf9a297e53794b5ad7703ac99.png   |  Bin 0 -> 32189 bytes
+ .../e8d8c6516f80fee44e17e0290a0799677c07f28a.png   |  Bin 0 -> 32140 bytes
+ .../f4bff1c50dc9bf235fea33bc55f89070293801ec.png   |  Bin 0 -> 23413 bytes
+ .../f6fbe4b164d1915a814f1edadc19dcc9b0e665bf.png   |  Bin 0 -> 29499 bytes
+ .../f8d0d988a03e3d93fbb41934d2d48cd052873b3d.png   |  Bin 0 -> 16928 bytes
+ .../fbfd08815ca02af33a1d216c84345f612afa9331.png   |  Bin 0 -> 32594 bytes
+ .../fc1553b7499bde71dbd0a73d77e8c37081d47cb9.png   |  Bin 0 -> 24076 bytes
+ tests/reports/FR-05-firefox/index.html             |   49 +
+ .../009328adc71ca170ef10953d891159f5020a81fe.png   |  Bin 0 -> 49550 bytes
+ .../0c21c1d5f61a4bf57a087f1d140731b81a1e6d8e.md    |  244 +++
+ .../12ba9fb610963684f435732d28281aa76b54f8e4.png   |  Bin 0 -> 42784 bytes
+ .../150b354fd5df0689552f594b3353b1ab70a235ac.png   |  Bin 0 -> 47384 bytes
+ .../16f4f741cf854837eb47e1b0976d0947228e7347.md    |  196 ++
+ .../1ef8671e820241f4890e7f50bb53989b5ca67313.png   |  Bin 0 -> 100678 bytes
+ .../26524f2f7c91aaaba9e583f5ce69f1dc32f651ba.png   |  Bin 0 -> 106957 bytes
+ .../2fcc6f9f3f89fdf7602539cc483e8274846f3825.md    |  244 +++
+ .../377d21c71729f36b64c8d60ed7e5fa6c341f604b.png   |  Bin 0 -> 63401 bytes
+ .../38ca5b5b64d247892947bcaa2427651ec80d765e.md    |  233 +++
+ .../3c467b1628007453fb4512680858999050b1a79c.png   |  Bin 0 -> 48018 bytes
+ .../424fc52e385240c4a91b564bba2bc17c55657d53.md    |  209 +++
+ .../436f3aa225447b5a62b9ebdfed66b7fdd2e05501.md    |  189 ++
+ .../488612b9e77d9e4c842755b71ca7a86fdcb96baa.png   |  Bin 0 -> 64640 bytes
+ .../4af99a6740b67b90de56f220dfc810fd1f546daa.md    |  383 ++++
+ .../4e02f6a360db88db40c87db569cff0d7af36ad40.png   |  Bin 0 -> 103542 bytes
+ .../5458636d82c7aaba4b6a3d6cf0062b4f4ef6c34f.png   |  Bin 0 -> 70978 bytes
+ .../54f9f0d1e71f8b5b190178326418d160d16f6458.png   |  Bin 0 -> 76028 bytes
+ .../5dc85cbb3229a5181c5abb5c26fb633edf35842c.md    |  196 ++
+ .../5df6872f43b98f4c70e84c28f0f77c8a8a15f0c8.png   |  Bin 0 -> 62597 bytes
+ .../62f3e1a445e8000e59a19c72b12cc35dc094de46.png   |  Bin 0 -> 52426 bytes
+ .../62f5f56e57090d709721976b3c19d45c3a8d9548.md    |  238 +++
+ .../6a1e380e8ddd63da7a7be62e23f4ac8d6c074d3a.png   |  Bin 0 -> 46825 bytes
+ .../6de2123e7fbfa6ccbfa9a432cc504c3aef1e6c31.md    |  196 ++
+ .../80ffcfe06e2400561ba4939aa2cd372a5c4a4fa9.md    |  244 +++
+ .../8225d113bcd0f2852a941830cc5de6bb8bcead60.png   |  Bin 0 -> 48212 bytes
+ .../853759ac5735d7e0f2b985a6254b8a485197c322.md    |  192 ++
+ .../8f11451007cd2829dc2e91456abf582c8d262bf3.png   |  Bin 0 -> 107822 bytes
+ .../a0e3e1703388b9a222356a23e09752989a7ef203.png   |  Bin 0 -> 61513 bytes
+ .../a3e89e8717e8f042851a0fcd3f1a865aa6c2c628.png   |  Bin 0 -> 60642 bytes
+ .../a52c8d837a5a092392cdc034bee59c4030234f63.md    |  209 +++
+ .../a53e822da9e0dea8f292ac9bce1ce4ce8a7940fd.png   |  Bin 0 -> 47935 bytes
+ .../a980d078497130735b3812191d05e2d0b59a2a0b.md    |  225 +++
+ .../bc48f7eb87f3ef540a7378d366f74575559912cd.png   |  Bin 0 -> 65131 bytes
+ .../d44daae5146b85e69d0dfa84aa36747c36a8521f.md    |  177 ++
+ .../d667f103329c20093059af8ec8fac31d5e2d373f.md    |  185 ++
+ .../daa8078b3e312a59699b6c72fe1c791142927d3c.png   |  Bin 0 -> 63652 bytes
+ .../de7d7aa9a73bbd9af69d344fd48cbec4ad6c9601.png   |  Bin 0 -> 63763 bytes
+ .../e8727c9deb5bf2c270482a0d554f26d43ead1fd6.png   |  Bin 0 -> 63337 bytes
+ .../f28deae6bfd80b130556f998495dcba688bae0b7.md    |  238 +++
+ tests/reports/FR-05-webkit/index.html              |   49 +
+ tests/reports/json/FR-05-firefox.json              | 1913 ++++++++++++++++++++
+ tests/reports/json/FR-05-webkit.json               | 1870 +++++++++++++++++++
+ tests/tools/report-shot.mjs                        |   14 +
+ tests/tools/run-matrix.mjs                         |   31 +
+ 89 files changed, 11778 insertions(+), 32 deletions(-)
+6372aa0 2026-12-12 17:34:13 +0700 hcmus-phat
+    FR-18: review fixes – per-cell assertions, anchored empty-button check, backend status check, poll alerts, XSS selector check, add missing AT21/AT22 cases
+
+ tests/playwright.config.ts            |  63 ++++-----
+ tests/specs/fr18-admin-orders.spec.ts | 238 +++++++++++++++++++++-------------
+ 2 files changed, 179 insertions(+), 122 deletions(-)
+54de8b7 2026-12-12 17:32:06 +0700 hcmus-phat
+    FR-18: AI draft v1 – admin orders specs (listing, buttons per state, actions, money BVA, address, access) + data file
+
+ tests/data/fr18-admin-orders.json     | 44 +++++++++++++++++
+ tests/specs/fr18-admin-orders.spec.ts | 91 +++++++++++++++++++++++++++++++++++
+ 2 files changed, 135 insertions(+)
+3490bcd 2026-12-12 17:31:51 +0700 hcmus-phat
+    FR-10: review fixes – poll async alerts (race), exact #id row locator, role-based admin POM, 4xx range + error body assertion, UI label checks
+
+ tests/data/fr10-state-machine.json     | 243 +++++++++++++++++++++++++++------
+ tests/pages/AdminOrdersPage.ts         |  54 ++++++--
+ tests/pages/ProfilePage.ts             |  23 +++-
+ tests/specs/fr10-state-machine.spec.ts |  69 +++++++---
+ 4 files changed, 312 insertions(+), 77 deletions(-)
+82f0a77 2026-12-12 17:30:04 +0700 hcmus-phat
+    FR-10: AI draft v1 – state machine specs (profile cancel, admin UI path, invalid transitions) + data file
+
+ tests/data/fr10-state-machine.json     | 42 ++++++++++++++++++
+ tests/pages/AdminOrdersPage.ts         | 27 ++++++++++++
+ tests/pages/ProfilePage.ts             | 20 +++++++++
+ tests/specs/fr10-state-machine.spec.ts | 79 ++++++++++++++++++++++++++++++++++
+ 4 files changed, 168 insertions(+)
+37daf8a 2026-12-12 17:29:30 +0700 hcmus-phat
+    FR-05: review fixes – wait on /api/products instead of sleep, role/structure locators, empty-state + sent-keyword assertions, soft asserts, per-test DB reset, 12 new data rows
+
+ tests/data/fr05-display.json    |  14 ++++-
+ tests/helpers/sut.ts            |  83 ++++++++++++++++++++++++--
+ tests/pages/HomePage.ts         |  32 +++++++---
+ tests/specs/fr05-search.spec.ts | 126 ++++++++++++++++++++++++++++++++++++----
+ 4 files changed, 227 insertions(+), 28 deletions(-)
+6fb6579 2026-12-12 17:20:26 +0700 hcmus-phat
+    FR-05: AI draft v1 – data-driven search/display specs, POM, multi-browser config
+
+ .gitignore                              |   5 +++
+ 2026.HW04.Automation Testing_En.pdf     | Bin 0 -> 463412 bytes
+ AI Templates-20261212T100258Z-1-001.zip | Bin 0 -> 353183 bytes
+ tests/data/fr05-display.json            |  18 ++++++++++
+ tests/data/fr05-search.json             |  16 +++++++++
+ tests/helpers/sut.ts                    |  51 ++++++++++++++++++++++++++
+ tests/package-lock.json                 |  61 ++++++++++++++++++++++++++++++++
+ tests/package.json                      |  15 ++++++++
+ tests/pages/HomePage.ts                 |  34 ++++++++++++++++++
+ tests/playwright.config.ts              |  31 ++++++++++++++++
+ tests/specs/fr05-search.spec.ts         |  48 +++++++++++++++++++++++++
+ 11 files changed, 279 insertions(+)

@@ -1,0 +1,1049 @@
+{
+  "config": {
+    "argv": [
+      "C:\\dev\\nodejs\\node.exe",
+      "D:\\University\\Testing\\HW04\\tests\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "specs/fr10-state-machine.spec.ts",
+      "--project=webkit"
+    ],
+    "configFile": "D:\\University\\Testing\\HW04\\tests\\playwright.config.ts",
+    "rootDir": "D:/University/Testing/HW04/tests/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120317",
+      "Run at (ISO)": "2026-12-12T11:22:12.002Z",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:22:12.002Z",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:22:12.002Z",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/University/Testing/HW04/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:22:12.002Z",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/University/Testing/HW04/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\University\\Testing\\HW04\\tests\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120317",
+          "Run at (ISO)": "2026-12-12T11:22:12.002Z",
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "snapshotDir": "D:\\University\\Testing\\HW04\\tests\\specs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "locale": "vi-VN",
+          "screenshot": "on",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit",
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/FR-10-webkit",
+          "open": "never",
+          "title": "Run by: 23120317 · 2026-12-12T11:22:12.002Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/FR-10-webkit.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr10-state-machine.spec.ts",
+      "file": "fr10-state-machine.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-10 Order State Machine",
+          "file": "fr10-state-machine.spec.ts",
+          "line": 19,
+          "column": 6,
+          "specs": [
+            {
+              "title": "FR10-AT01 [positive] đơn \"pending\" – nút Hủy đơn hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 825,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:12.444Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-f21fe-n-hiển-thị-trên-trang-Hồ-sơ-webkit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-2454b463c5d2d9b09d8d",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT02 [positive] đơn \"confirmed\" – nút Hủy đơn hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 724,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:13.336Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-fd6c3-n-hiển-thị-trên-trang-Hồ-sơ-webkit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-7e83d6c83ef382aa55f9",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT03 [negative] đơn \"shipping\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-01 (web hiện nút Hủy cho đơn đang giao)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5712,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 51,
+                          "line": 40
+                        },
+                        "snippet": " \u001b[90m 38 |\u001b[39m       \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mstatus(id))\u001b[33m.\u001b[39mtoHaveText(label(tc\u001b[33m.\u001b[39mstate))\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mcancelVisible) \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m       \u001b[36melse\u001b[39m \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m   }\n \u001b[90m 43 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 51,
+                            "line": 40
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  38 |       await expect(profile.status(id)).toHaveText(label(tc.state));\n  39 |       if (tc.cancelVisible) await expect(profile.cancelButton(id)).toBeEnabled();\n> 40 |       else await expect(profile.cancelButton(id)).toHaveCount(0);\n     |                                                   ^\n  41 |     });\n  42 |   }\n  43 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:14.064Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-01 (web hiện nút Hủy cho đơn đang giao)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-1321f-G-hiển-thị-trên-trang-Hồ-sơ-webkit\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-1321f-G-hiển-thị-trên-trang-Hồ-sơ-webkit\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 51,
+                        "line": 40
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-67ad1750210ad0c1d00d",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT04 [negative] đơn \"delivered\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 791,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:20.263Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-22599-G-hiển-thị-trên-trang-Hồ-sơ-webkit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-10d60163962da46b00fa",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT05 [negative] đơn \"canceled\" – nút Hủy đơn KHÔNG hiển thị trên trang Hồ sơ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 687,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:21.128Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-3178d-G-hiển-thị-trên-trang-Hồ-sơ-webkit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-fd008f0dd32d885e0b56",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 32,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT06 [positive] user bấm \"Hủy đơn\" với đơn \"pending\" → đơn thành Đã hủy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 885,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:21.819Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-27d08--pending-→-đơn-thành-Đã-hủy-webkit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-5d0fab317856290b4406",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 45,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT07 [positive] user bấm \"Hủy đơn\" với đơn \"confirmed\" → đơn thành Đã hủy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 886,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:22.707Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-6f995-onfirmed-→-đơn-thành-Đã-hủy-webkit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-88feca9f635b9a57b558",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 45,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT08 [positive] admin chuyển pending → confirmed → shipping → delivered trên giao diện, user thấy \"Đã giao\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1575,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:23.597Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-e98ff-iao-diện-user-thấy-Đã-giao--webkit\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-e98ff-iao-diện-user-thấy-Đã-giao--webkit\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-a566f5d1a5d24fbb3bc2",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 60,
+              "column": 3
+            },
+            {
+              "title": "FR10-AT09 [edge] trang Hồ sơ mở sẵn, đơn đã sang delivered → bấm Hủy phải báo lỗi, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 852,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:25.177Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-6d438-o-lỗi-trạng-thái-giữ-nguyên-webkit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-705518765f816cdfd490",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "FR10-AT18 [negative] user-cancel với token \"none\" → 401, trạng thái giữ pending",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 157,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:26.032Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-04f06bb372fcc5e908f7",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 98,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT19 [negative] admin-status với token \"Bearer abc.def.ghi\" → 403, trạng thái giữ pending",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 151,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:26.192Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-1d2e1085c41d8e7fcc70",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 98,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT10 [negative] admin: delivered → canceled phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 168,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:26.345Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-679debaff05f4a1c116c",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT11 [negative] admin: canceled → delivered phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-02 (canceled → delivered được chấp nhận)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 158,
+                      "error": {
+                        "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:26.516Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-02 (canceled → delivered được chấp nhận)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-3bb6e--chối-trạng-thái-giữ-nguyên-webkit\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-c9b530bc352be1941453",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT12 [negative] admin: pending → shipping phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 200,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:27.111Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-5c6c5f68d0e0c77f9ae1",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT13 [negative] admin: shipping → confirmed phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 181,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:27.335Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-e70ed95b937fd39bb0ae",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT14 [edge] admin: pending → pending phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 162,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:27.519Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-07a5d5d457f32cc735b9",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT15 [edge] admin: pending → CONFIRMED phải bị từ chối, trạng thái giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 152,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:27.684Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-8adbc4ff30031878317f",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT16 [negative] user-cancel: shipping → canceled phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-03 (user hủy được đơn shipping)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 183,
+                      "error": {
+                        "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:27.838Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-03 (user hủy được đơn shipping)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-d38da--chối-trạng-thái-giữ-nguyên-webkit\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-67a253529d577c15641c",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            },
+            {
+              "title": "FR10-AT17 [negative] user-on-admin-api: pending → confirmed phải bị từ chối, trạng thái giữ nguyên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "bug",
+                      "description": "BUG-FR10-04 (API admin không kiểm tra role)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 193,
+                      "error": {
+                        "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                        "stack": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
+                        "location": {
+                          "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                          "column": 64,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                            "column": 64,
+                            "line": 118
+                          },
+                          "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T11:22:28.473Z",
+                      "annotations": [
+                        {
+                          "type": "bug",
+                          "description": "BUG-FR10-04 (API admin không kiểm tra role)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\University\\Testing\\HW04\\tests\\test-results\\fr10-state-machine-FR-10-O-6ee34--chối-trạng-thái-giữ-nguyên-webkit\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
+                        "column": 64,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90e3e8a8ece55fe8691c-de926d48b8faa16dc8bf",
+              "file": "fr10-state-machine.spec.ts",
+              "line": 110,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T11:22:12.005Z",
+    "duration": 16703.644999999997,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}
