@@ -3,7 +3,7 @@
 - **SUT:** [ttbhanh/eshop-sut](https://github.com/ttbhanh/eshop-sut) commit `85af3ba`
 - **Tính năng** (giữ nguyên phân công HW02): **FR-05** Xem danh sách & tìm kiếm sản phẩm (Pool A) · **FR-10** Order State Machine (Pool B) · **FR-18** Quản lý đơn hàng – Admin (Pool C)
 - **Công cụ:** Playwright 1.66 + Playwright HTML reporter · Chromium / Firefox / WebKit · AI: Claude Code (Claude Opus 5.5)
-- **Repo GitHub (public):** _<điền link sau khi push>_
+- **Repo GitHub (public):** https://github.com/hcmus-phat/23120317_HW04_AI_Automation
 
 ## 1. Bảng tự đánh giá
 
@@ -25,7 +25,7 @@
 | Số lần chạy trình duyệt | **9** (3 tính năng × Chromium / Firefox / WebKit), mỗi lần 1 HTML report |
 | Lượt thực thi (test × trình duyệt) | 210 |
 | Passed / Failed | **126 / 84** |
-| Số bug (GitHub Issues) | **20** |
+| Số bug | **20** – [KTPM2026/HW04 #19–#38](https://github.com/KTPM2026/HW04/issues?q=is%3Aissue%20author%3Ahcmus-phat) |
 | Kết quả giữa 3 trình duyệt | nhất quán – mỗi test cho cùng kết quả trên cả 3 trình duyệt |
 
 | Tính năng | Trình duyệt | Bắt đầu (ISO) | Automated | Executed | Passed | Failed | HTML report |
@@ -44,7 +44,6 @@
 - **Video demo:** _<dán link YouTube unlisted>_
 - **Video demo Agent Skill:** _<dán link YouTube nếu có>_
 - Chi tiết: [report/MAIN-REPORT.md](report/MAIN-REPORT.md) · Bug: [bugs/BUG-REPORT.md](bugs/BUG-REPORT.md)
-
 
 ## 3. Cấu trúc bài nộp
 

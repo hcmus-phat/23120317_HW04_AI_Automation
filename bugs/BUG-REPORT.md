@@ -4,26 +4,26 @@ Tổng: **20 bug**, mỗi bug được phát hiện bởi ít nhất một asser
 
 | Mã | Tính năng | Mức độ | Tiêu đề | Test | Issue |
 |---|---|---|---|---|---|
-| [BUG-FR05-01](BUG-FR05-01.md) | FR-05 | P2 – Major | Giá sản phẩm hiển thị đơn vị "VND" và dấu phân cách phụ thuộc locale trình duyệt (phải là "30.000.000 ₫") | FR05-AT00, FR05-AT15, FR05-AT16, FR05-AT17, FR05-AT25 | — |
-| [BUG-FR05-02](BUG-FR05-02.md) | FR-05 | P3 – Minor | Ảnh sản phẩm ở trang chủ có alt rỗng (alt="") | FR05-AT00 | — |
-| [BUG-FR05-03](BUG-FR05-03.md) | FR-05 | P3 – Minor | Trang chủ có 2 thẻ <h1> khi có sản phẩm | FR05-AT00 | — |
-| [BUG-FR05-04](BUG-FR05-04.md) | FR-05 | P2 – Major | Tìm kiếm chữ HOA có dấu tiếng Việt ("BÀN PHÍM") không ra kết quả | FR05-AT05 | — |
-| [BUG-FR05-05](BUG-FR05-05.md) | FR-05 | P0 – Critical | SQL Injection ở tham số search: "' OR '1'='1" trả về toàn bộ sản phẩm, "'" làm lộ lỗi CSDL | FR05-AT11, FR05-AT22 | — |
-| [BUG-FR05-06](BUG-FR05-06.md) | FR-05 | P3 – Minor | Ký tự "%" trong từ khóa được hiểu là wildcard → trả về toàn bộ sản phẩm | FR05-AT12 | — |
-| [BUG-FR05-07](BUG-FR05-07.md) | FR-05 | P2 – Major | Từ khóa không được URL-encode: "Pro&Max" bị cắt thành "Pro" và trả 3 sản phẩm | FR05-AT13 | — |
-| [BUG-FR05-08](BUG-FR05-08.md) | FR-05 | P3 – Minor | Không có empty state khi tìm kiếm không có kết quả hoặc danh mục rỗng | FR05-AT09, FR05-AT10, FR05-AT14, FR05-AT23 | — |
-| [BUG-FR05-09](BUG-FR05-09.md) | FR-05 | P0 – Critical | Reflected XSS: từ khóa tìm kiếm được render thành HTML và thực thi JavaScript | FR05-AT18, FR05-AT19 | — |
-| [BUG-FR05-10](BUG-FR05-10.md) | FR-05 | P3 – Minor | Dòng "Kết quả tìm kiếm cho:" thay đổi theo ô nhập khi chưa bấm Tìm | FR05-AT21 | — |
-| [BUG-FR05-11](BUG-FR05-11.md) | FR-05 | P1 – High | Trang chủ render nguyên HTML lỗi từ server (thêm <h1>, lộ chi tiết SQLITE_ERROR) | FR05-AT24 | — |
-| [BUG-FR05-12](BUG-FR05-12.md) | FR-05 | P3 – Minor | Trang chủ không có trạng thái loading khi đang tải danh sách sản phẩm | FR05-AT26 | — |
-| [BUG-FR10-01](BUG-FR10-01.md) | FR-10 | P1 – High | Trang Hồ sơ hiển thị nút "Hủy đơn" cho đơn đang giao (shipping) | FR10-AT03 | — |
-| [BUG-FR10-02](BUG-FR10-02.md) | FR-10 | P1 – High | Admin chuyển được đơn đã hủy (canceled) sang delivered – phá vỡ trạng thái kết thúc | FR10-AT11 | — |
-| [BUG-FR10-03](BUG-FR10-03.md) | FR-10 | P1 – High | User hủy được đơn đang giao (shipping) qua API | FR10-AT16 | — |
-| [BUG-FR10-04](BUG-FR10-04.md) | FR-10 | P0 – Critical | API admin đổi trạng thái đơn không kiểm tra role: user thường tự xác nhận đơn | FR10-AT17 | — |
-| [BUG-FR18-01](BUG-FR18-01.md) | FR-18 | P1 – High | Đơn "Đã hủy" có nút "Đánh dấu Đã giao" trong Web Admin | FR18-AT06 | — |
-| [BUG-FR18-02](BUG-FR18-02.md) | FR-18 | P0 – Critical | Stored XSS ở cột Địa chỉ của trang Quản lý đơn hàng (admin) | FR18-AT17, FR18-AT18 | — |
-| [BUG-FR18-03](BUG-FR18-03.md) | FR-18 | P0 – Critical | Token user thường đặt vào localStorage.adminToken mở được Web Admin và xem toàn bộ đơn hàng | FR18-AT21 | — |
-| [BUG-FR18-04](BUG-FR18-04.md) | FR-18 | P3 – Minor | Tổng tiền trong Web Admin phụ thuộc locale trình duyệt ("30,500,000 ₫" với en-US) | FR18-AT22 | — |
+| [BUG-FR05-01](BUG-FR05-01.md) | FR-05 | P2 – Major | Giá sản phẩm hiển thị đơn vị "VND" và dấu phân cách phụ thuộc locale trình duyệt (phải là "30.000.000 ₫") | FR05-AT00, FR05-AT15, FR05-AT16, FR05-AT17, FR05-AT25 | [link](https://github.com/KTPM2026/HW04/issues/19) |
+| [BUG-FR05-02](BUG-FR05-02.md) | FR-05 | P3 – Minor | Ảnh sản phẩm ở trang chủ có alt rỗng (alt="") | FR05-AT00 | [link](https://github.com/KTPM2026/HW04/issues/20) |
+| [BUG-FR05-03](BUG-FR05-03.md) | FR-05 | P3 – Minor | Trang chủ có 2 thẻ <h1> khi có sản phẩm | FR05-AT00 | [link](https://github.com/KTPM2026/HW04/issues/21) |
+| [BUG-FR05-04](BUG-FR05-04.md) | FR-05 | P2 – Major | Tìm kiếm chữ HOA có dấu tiếng Việt ("BÀN PHÍM") không ra kết quả | FR05-AT05 | [link](https://github.com/KTPM2026/HW04/issues/22) |
+| [BUG-FR05-05](BUG-FR05-05.md) | FR-05 | P0 – Critical | SQL Injection ở tham số search: "' OR '1'='1" trả về toàn bộ sản phẩm, "'" làm lộ lỗi CSDL | FR05-AT11, FR05-AT22 | [link](https://github.com/KTPM2026/HW04/issues/23) |
+| [BUG-FR05-06](BUG-FR05-06.md) | FR-05 | P3 – Minor | Ký tự "%" trong từ khóa được hiểu là wildcard → trả về toàn bộ sản phẩm | FR05-AT12 | [link](https://github.com/KTPM2026/HW04/issues/24) |
+| [BUG-FR05-07](BUG-FR05-07.md) | FR-05 | P2 – Major | Từ khóa không được URL-encode: "Pro&Max" bị cắt thành "Pro" và trả 3 sản phẩm | FR05-AT13 | [link](https://github.com/KTPM2026/HW04/issues/25) |
+| [BUG-FR05-08](BUG-FR05-08.md) | FR-05 | P3 – Minor | Không có empty state khi tìm kiếm không có kết quả hoặc danh mục rỗng | FR05-AT09, FR05-AT10, FR05-AT14, FR05-AT23 | [link](https://github.com/KTPM2026/HW04/issues/26) |
+| [BUG-FR05-09](BUG-FR05-09.md) | FR-05 | P0 – Critical | Reflected XSS: từ khóa tìm kiếm được render thành HTML và thực thi JavaScript | FR05-AT18, FR05-AT19 | [link](https://github.com/KTPM2026/HW04/issues/27) |
+| [BUG-FR05-10](BUG-FR05-10.md) | FR-05 | P3 – Minor | Dòng "Kết quả tìm kiếm cho:" thay đổi theo ô nhập khi chưa bấm Tìm | FR05-AT21 | [link](https://github.com/KTPM2026/HW04/issues/28) |
+| [BUG-FR05-11](BUG-FR05-11.md) | FR-05 | P1 – High | Trang chủ render nguyên HTML lỗi từ server (thêm <h1>, lộ chi tiết SQLITE_ERROR) | FR05-AT24 | [link](https://github.com/KTPM2026/HW04/issues/29) |
+| [BUG-FR05-12](BUG-FR05-12.md) | FR-05 | P3 – Minor | Trang chủ không có trạng thái loading khi đang tải danh sách sản phẩm | FR05-AT26 | [link](https://github.com/KTPM2026/HW04/issues/30) |
+| [BUG-FR10-01](BUG-FR10-01.md) | FR-10 | P1 – High | Trang Hồ sơ hiển thị nút "Hủy đơn" cho đơn đang giao (shipping) | FR10-AT03 | [link](https://github.com/KTPM2026/HW04/issues/31) |
+| [BUG-FR10-02](BUG-FR10-02.md) | FR-10 | P1 – High | Admin chuyển được đơn đã hủy (canceled) sang delivered – phá vỡ trạng thái kết thúc | FR10-AT11 | [link](https://github.com/KTPM2026/HW04/issues/32) |
+| [BUG-FR10-03](BUG-FR10-03.md) | FR-10 | P1 – High | User hủy được đơn đang giao (shipping) qua API | FR10-AT16 | [link](https://github.com/KTPM2026/HW04/issues/33) |
+| [BUG-FR10-04](BUG-FR10-04.md) | FR-10 | P0 – Critical | API admin đổi trạng thái đơn không kiểm tra role: user thường tự xác nhận đơn | FR10-AT17 | [link](https://github.com/KTPM2026/HW04/issues/34) |
+| [BUG-FR18-01](BUG-FR18-01.md) | FR-18 | P1 – High | Đơn "Đã hủy" có nút "Đánh dấu Đã giao" trong Web Admin | FR18-AT06 | [link](https://github.com/KTPM2026/HW04/issues/35) |
+| [BUG-FR18-02](BUG-FR18-02.md) | FR-18 | P0 – Critical | Stored XSS ở cột Địa chỉ của trang Quản lý đơn hàng (admin) | FR18-AT17, FR18-AT18 | [link](https://github.com/KTPM2026/HW04/issues/36) |
+| [BUG-FR18-03](BUG-FR18-03.md) | FR-18 | P0 – Critical | Token user thường đặt vào localStorage.adminToken mở được Web Admin và xem toàn bộ đơn hàng | FR18-AT21 | [link](https://github.com/KTPM2026/HW04/issues/37) |
+| [BUG-FR18-04](BUG-FR18-04.md) | FR-18 | P3 – Minor | Tổng tiền trong Web Admin phụ thuộc locale trình duyệt ("30,500,000 ₫" với en-US) | FR18-AT22 | [link](https://github.com/KTPM2026/HW04/issues/38) |
 
 Theo mức độ: P2 – Major: 3 · P3 – Minor: 7 · P0 – Critical: 5 · P1 – High: 5
 
@@ -34,6 +34,8 @@ Theo tính năng: FR-05: 12 · FR-10: 4 · FR-18: 4
 ## [BUG][FR-05][UI] Giá sản phẩm hiển thị đơn vị "VND" và dấu phân cách phụ thuộc locale trình duyệt (phải là "30.000.000 ₫")
 
 **Mã:** `BUG-FR05-01` · **Mức độ:** P2 – Major · **Test tự động phát hiện:** `FR05-AT00`, `FR05-AT15`, `FR05-AT16`, `FR05-AT17`, `FR05-AT25` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/19
 
 ### Môi trường
 
@@ -69,6 +71,8 @@ Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :30
 
 **Mã:** `BUG-FR05-02` · **Mức độ:** P3 – Minor · **Test tự động phát hiện:** `FR05-AT00` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/20
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -101,6 +105,8 @@ Mỗi ảnh có alt text mô tả (vd. tên sản phẩm).
 ## [BUG][FR-05][UI / SEO] Trang chủ có 2 thẻ <h1> khi có sản phẩm
 
 **Mã:** `BUG-FR05-03` · **Mức độ:** P3 – Minor · **Test tự động phát hiện:** `FR05-AT00` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/21
 
 ### Môi trường
 
@@ -135,6 +141,8 @@ Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :30
 
 **Mã:** `BUG-FR05-04` · **Mức độ:** P2 – Major · **Test tự động phát hiện:** `FR05-AT05` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/22
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -167,6 +175,8 @@ SQLite `LIKE` chỉ không phân biệt hoa/thường với ký tự ASCII.
 ## [BUG][FR-05][Security] SQL Injection ở tham số search: "' OR '1'='1" trả về toàn bộ sản phẩm, "'" làm lộ lỗi CSDL
 
 **Mã:** `BUG-FR05-05` · **Mức độ:** P0 – Critical · **Test tự động phát hiện:** `FR05-AT11`, `FR05-AT22` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/23
 
 ### Môi trường
 
@@ -202,6 +212,8 @@ Payload trả về đủ 5 sản phẩm. Với `'` trang hiển thị khối đ�
 
 **Mã:** `BUG-FR05-06` · **Mức độ:** P3 – Minor · **Test tự động phát hiện:** `FR05-AT12` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/24
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -234,6 +246,8 @@ Không escape `%`/`_` khi dựng mẫu LIKE.
 ## [BUG][FR-05][Search] Từ khóa không được URL-encode: "Pro&Max" bị cắt thành "Pro" và trả 3 sản phẩm
 
 **Mã:** `BUG-FR05-07` · **Mức độ:** P2 – Major · **Test tự động phát hiện:** `FR05-AT13` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/25
 
 ### Môi trường
 
@@ -269,6 +283,8 @@ Server nhận đúng `Pro&Max` → 0 sản phẩm.
 
 **Mã:** `BUG-FR05-08` · **Mức độ:** P3 – Minor · **Test tự động phát hiện:** `FR05-AT09`, `FR05-AT10`, `FR05-AT14`, `FR05-AT23` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/26
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -301,6 +317,8 @@ Empty state có icon/hình minh họa + thông báo thân thiện (vd. "Không t
 ## [BUG][FR-05][Security] Reflected XSS: từ khóa tìm kiếm được render thành HTML và thực thi JavaScript
 
 **Mã:** `BUG-FR05-09` · **Mức độ:** P0 – Critical · **Test tự động phát hiện:** `FR05-AT18`, `FR05-AT19` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/27
 
 ### Môi trường
 
@@ -335,6 +353,8 @@ Từ khóa hiển thị nguyên văn dạng text, không có alert.
 
 **Mã:** `BUG-FR05-10` · **Mức độ:** P3 – Minor · **Test tự động phát hiện:** `FR05-AT21` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/28
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -367,6 +387,8 @@ Dòng giữ từ khóa đã tìm ("iphone").
 ## [BUG][FR-05][Security] Trang chủ render nguyên HTML lỗi từ server (thêm <h1>, lộ chi tiết SQLITE_ERROR)
 
 **Mã:** `BUG-FR05-11` · **Mức độ:** P1 – High · **Test tự động phát hiện:** `FR05-AT24` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/29
 
 ### Môi trường
 
@@ -401,6 +423,8 @@ Thông báo lỗi thân thiện dạng text; không render HTML từ server, kh�
 
 **Mã:** `BUG-FR05-12` · **Mức độ:** P3 – Minor · **Test tự động phát hiện:** `FR05-AT26` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/30
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -433,6 +457,8 @@ Hiển thị trạng thái loading cho tới khi dữ liệu về.
 ## [BUG][FR-10][UI] Trang Hồ sơ hiển thị nút "Hủy đơn" cho đơn đang giao (shipping)
 
 **Mã:** `BUG-FR10-01` · **Mức độ:** P1 – High · **Test tự động phát hiện:** `FR10-AT03` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/31
 
 ### Môi trường
 
@@ -467,6 +493,8 @@ Không có nút Hủy khi đơn đang giao.
 
 **Mã:** `BUG-FR10-02` · **Mức độ:** P1 – High · **Test tự động phát hiện:** `FR10-AT11` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/32
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -499,6 +527,8 @@ HTTP 200, đơn thành `delivered`.
 ## [BUG][FR-10][API] User hủy được đơn đang giao (shipping) qua API
 
 **Mã:** `BUG-FR10-03` · **Mức độ:** P1 – High · **Test tự động phát hiện:** `FR10-AT16` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/33
 
 ### Môi trường
 
@@ -533,6 +563,8 @@ HTTP 200 "Order canceled successfully", đơn thành `canceled`.
 
 **Mã:** `BUG-FR10-04` · **Mức độ:** P0 – Critical · **Test tự động phát hiện:** `FR10-AT17` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/34
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -565,6 +597,8 @@ HTTP 200, đơn thành `confirmed`.
 ## [BUG][FR-18][UI] Đơn "Đã hủy" có nút "Đánh dấu Đã giao" trong Web Admin
 
 **Mã:** `BUG-FR18-01` · **Mức độ:** P1 – High · **Test tự động phát hiện:** `FR18-AT06` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/35
 
 ### Môi trường
 
@@ -599,6 +633,8 @@ Không có nút hành động nào.
 
 **Mã:** `BUG-FR18-02` · **Mức độ:** P0 – Critical · **Test tự động phát hiện:** `FR18-AT17`, `FR18-AT18` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/36
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -632,6 +668,8 @@ Hộp thoại `alert('XSS')` bật lên trong phiên admin; ô địa chỉ ch�
 
 **Mã:** `BUG-FR18-03` · **Mức độ:** P0 – Critical · **Test tự động phát hiện:** `FR18-AT21` (fail trên cả 3 trình duyệt)
 
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/37
+
 ### Môi trường
 
 Windows 11; Playwright 1.66 (Chromium, Firefox, WebKit); Node 22.19; backend :3000, web :5173, admin :5174; DB reset bằng `node database.js` trước mỗi test. EShop commit `85af3ba`. Người kiểm thử: Nguyễn Đức Phát – 23120317; ngày 12/12/2026.
@@ -664,6 +702,8 @@ Role chỉ kiểm ở client khi đăng nhập (`App.jsx:65`); `GET /api/admin/o
 ## [BUG][FR-18][UI] Tổng tiền trong Web Admin phụ thuộc locale trình duyệt ("30,500,000 ₫" với en-US)
 
 **Mã:** `BUG-FR18-04` · **Mức độ:** P3 – Minor · **Test tự động phát hiện:** `FR18-AT22` (fail trên cả 3 trình duyệt)
+
+**GitHub Issue:** https://github.com/KTPM2026/HW04/issues/38
 
 ### Môi trường
 

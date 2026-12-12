@@ -1,0 +1,28 @@
+**Người báo cáo:** Nguyễn Đức Phát (`23120317`)
+**Chức năng:** FR-05 (`FR05-AT21` – Playwright, fail trên Chromium / Firefox / WebKit)
+**Mức độ:** P3 – Minor
+**Mã nội bộ:** `BUG-FR05-10`
+
+## Mô tả lỗi
+Dòng "Kết quả tìm kiếm cho:" thay đổi theo ô nhập khi chưa bấm Tìm.
+
+**Oracle:** README FR-05 (kết quả tìm kiếm phản ánh đúng truy vấn). ([SRS](https://github.com/ttbhanh/eshop-sut/blob/85af3ba875c88283615e22cb108f13e2fccaf0e9/README.md))
+**Nguyên nhân nghi ngờ:** `Home.jsx:61-64` hiển thị state `search` của ô input.
+
+## Môi trường
+Windows 11 · Playwright 1.66 (Chromium, Firefox, WebKit) · Node 22.19 · EShop commit `85af3ba` · backend :3000, web :5173, admin :5174 · DB reset (`node database.js`) trước mỗi test · 12/12/2026.
+
+## Steps to reproduce
+1. Tìm `iphone`.
+2. Gõ thêm thành `iphoneX` nhưng **không** bấm Tìm.
+
+## Actual result
+Dòng hiển thị "Kết quả tìm kiếm cho: iphoneX" trong khi danh sách vẫn là kết quả của "iphone".
+
+## Expected result
+Dòng giữ từ khóa đã tìm ("iphone").
+
+## Evidence
+![BUG-FR05-10](https://raw.githubusercontent.com/hcmus-phat/23120317_HW04_AI_Automation/37cf065d0a83e7caef47097f4ecb59ba9685f3c7/bugs/screenshots/BUG-FR05-10.png)
+
+Script: [`tests/specs`](https://github.com/hcmus-phat/23120317_HW04_AI_Automation/tree/37cf065d0a83e7caef47097f4ecb59ba9685f3c7/tests/specs) · Bug report: [`bugs/BUG-FR05-10.md`](https://github.com/hcmus-phat/23120317_HW04_AI_Automation/blob/37cf065d0a83e7caef47097f4ecb59ba9685f3c7/bugs/BUG-FR05-10.md)
