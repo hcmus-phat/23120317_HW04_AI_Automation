@@ -1,0 +1,16 @@
+[
+  { "id": "FR05-AT01", "ref": "HW02 FR05-DT02", "type": "positive", "title": "tìm chữ thường khớp đầu tên", "keyword": "iphone", "via": "button", "expected": ["iPhone 15 Pro Max"] },
+  { "id": "FR05-AT02", "ref": "HW02 FR05-DT03", "type": "positive", "title": "tìm chữ HOA bằng phím Enter", "keyword": "MACBOOK", "via": "enter", "expected": ["MacBook Pro M3"] },
+  { "id": "FR05-AT03", "ref": "HW02 FR05-DT04", "type": "positive", "title": "tìm chỉ gồm chữ số", "keyword": "15", "via": "button", "expected": ["iPhone 15 Pro Max"] },
+  { "id": "FR05-AT04", "ref": "HW02 FR05-DT05", "type": "positive", "title": "tìm tiếng Việt có dấu", "keyword": "Bàn phím", "via": "button", "expected": ["Bàn phím cơ Keychron Q1"] },
+  { "id": "FR05-AT05", "ref": "HW02 FR05-DT06", "type": "edge", "title": "tìm tiếng Việt có dấu viết HOA", "keyword": "BÀN PHÍM", "via": "button", "expected": ["Bàn phím cơ Keychron Q1"] },
+  { "id": "FR05-AT06", "ref": "HW02 FR05-DT08", "type": "positive", "title": "từ khóa có khoảng trắng ở giữa", "keyword": "Pro Max", "via": "button", "expected": ["iPhone 15 Pro Max"] },
+  { "id": "FR05-AT07", "ref": "HW02 FR05-DT12a", "type": "positive", "title": "chuỗi con nằm giữa tên", "keyword": "Galaxy", "via": "button", "expected": ["Samsung Galaxy S24 Ultra"] },
+  { "id": "FR05-AT08", "ref": "HW02 FR05-DT12b", "type": "positive", "title": "từ khóa khớp nhiều sản phẩm", "keyword": "Pro", "via": "button", "expected": ["iPhone 15 Pro Max", "MacBook Pro M3", "Tai nghe AirPods Pro 2"] },
+  { "id": "FR05-AT09", "ref": "HW02 FR05-DT13", "type": "negative", "title": "từ khóa không có trong dữ liệu", "keyword": "Nokia", "via": "button", "expected": [] },
+  { "id": "FR05-AT10", "ref": "HW02 FR05-DT14", "type": "negative", "title": "từ khóa chỉ có trong mô tả (không tìm theo mô tả)", "keyword": "Apple", "via": "button", "expected": [] },
+  { "id": "FR05-AT11", "ref": "HW02 FR05-DT31", "type": "negative", "title": "payload SQL Injection", "keyword": "' OR '1'='1", "via": "button", "expected": [] },
+  { "id": "FR05-AT12", "ref": "HW02 FR05-DT32", "type": "edge", "title": "ký tự đại diện LIKE %", "keyword": "%", "via": "button", "expected": [] },
+  { "id": "FR05-AT13", "ref": "HW02 FR05-DT33", "type": "edge", "title": "ký tự & trong từ khóa", "keyword": "Pro&Max", "via": "button", "expected": [] },
+  { "id": "FR05-AT14", "ref": "HW02 FR05-DT34", "type": "edge", "title": "emoji 4 byte", "keyword": "📱", "via": "button", "expected": [] }
+]

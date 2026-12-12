@@ -1,0 +1,5 @@
+eshop-sut/
+node_modules/
+tests/test-results/
+*.log
+.playwright-artifacts/
