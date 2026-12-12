@@ -1,26 +1,126 @@
 {
   "seed": [
-    { "name": "iPhone 15 Pro Max", "price": "30.000.000 ₫" },
-    { "name": "Samsung Galaxy S24 Ultra", "price": "28.000.000 ₫" },
-    { "name": "MacBook Pro M3", "price": "45.000.000 ₫" },
-    { "name": "Tai nghe AirPods Pro 2", "price": "6.000.000 ₫" },
-    { "name": "Bàn phím cơ Keychron Q1", "price": "4.000.000 ₫" }
+    {
+      "name": "iPhone 15 Pro Max",
+      "price": "30.000.000 ₫"
+    },
+    {
+      "name": "Samsung Galaxy S24 Ultra",
+      "price": "28.000.000 ₫"
+    },
+    {
+      "name": "MacBook Pro M3",
+      "price": "45.000.000 ₫"
+    },
+    {
+      "name": "Tai nghe AirPods Pro 2",
+      "price": "6.000.000 ₫"
+    },
+    {
+      "name": "Bàn phím cơ Keychron Q1",
+      "price": "4.000.000 ₫"
+    }
   ],
   "prices": [
-    { "id": "FR05-AT15", "ref": "HW02 FR05-DT23", "type": "edge", "name": "Gia500", "price": 500, "expected": "500 ₫" },
-    { "id": "FR05-AT16", "ref": "HW02 FR05-DT23", "type": "positive", "name": "Gia50K", "price": 50000, "expected": "50.000 ₫" },
-    { "id": "FR05-AT17", "ref": "HW02 FR05-DT23", "type": "edge", "name": "Gia1Ty5", "price": 1500000000, "expected": "1.500.000.000 ₫" }
+    {
+      "id": "FR05-AT15",
+      "ref": "HW02 FR05-DT23",
+      "type": "edge",
+      "name": "Gia500",
+      "price": 500,
+      "expected": "500 ₫"
+    },
+    {
+      "id": "FR05-AT16",
+      "ref": "HW02 FR05-DT23",
+      "type": "positive",
+      "name": "Gia50K",
+      "price": 50000,
+      "expected": "50.000 ₫"
+    },
+    {
+      "id": "FR05-AT17",
+      "ref": "HW02 FR05-DT23",
+      "type": "edge",
+      "name": "Gia1Ty5",
+      "price": 1500000000,
+      "expected": "1.500.000.000 ₫"
+    }
   ],
   "xss": [
-    { "id": "FR05-AT18", "ref": "HW02 FR05-DT28", "type": "negative", "keyword": "<b>abc</b>", "forbiddenSelector": "b" },
-    { "id": "FR05-AT19", "ref": "HW02 FR05-DT29", "type": "negative", "keyword": "<img src=x onerror=alert(1)>", "forbiddenSelector": "img[src='x']" }
+    {
+      "id": "FR05-AT18",
+      "ref": "HW02 FR05-DT28",
+      "type": "negative",
+      "keyword": "<b>abc</b>",
+      "forbiddenSelector": "b"
+    },
+    {
+      "id": "FR05-AT19",
+      "ref": "HW02 FR05-DT29",
+      "type": "negative",
+      "keyword": "<img src=x onerror=alert(1)>",
+      "forbiddenSelector": "img[src='x']"
+    }
   ],
   "scenarios": {
-    "clearSearch": { "id": "FR05-AT20", "ref": "HW02 FR05-DT15", "type": "positive", "first": "iphone", "second": "" },
-    "typingWithoutSubmit": { "id": "FR05-AT21", "ref": "HW02 FR05-DT16", "type": "edge", "submitted": "iphone", "typed": "iphoneX" },
-    "apostrophe": { "id": "FR05-AT22", "ref": "HW02 FR05-DT30", "type": "negative", "keyword": "'", "leakPatterns": ["Database Error", "SQLITE_ERROR"] },
-    "emptyCatalog": { "id": "FR05-AT23", "ref": "HW02 FR05-DT21", "type": "edge", "deleteIds": [1, 2, 3, 4, 5] },
-    "serverErrorHtml": { "id": "FR05-AT24", "ref": "HW02 FR05-DT46", "type": "negative", "status": 500, "body": "<h1>Database Error</h1><p>SQLITE_ERROR: near \"x\": syntax error</p>" },
-    "englishLocale": { "id": "FR05-AT25", "ref": "HW02 FR05-DT26", "type": "edge", "locale": "en-US", "name": "iPhone 15 Pro Max", "expected": "30.000.000 ₫" }
+    "clearSearch": {
+      "id": "FR05-AT20",
+      "ref": "HW02 FR05-DT15",
+      "type": "positive",
+      "first": "iphone",
+      "second": ""
+    },
+    "typingWithoutSubmit": {
+      "id": "FR05-AT21",
+      "ref": "HW02 FR05-DT16",
+      "type": "edge",
+      "submitted": "iphone",
+      "typed": "iphoneX"
+    },
+    "apostrophe": {
+      "id": "FR05-AT22",
+      "ref": "HW02 FR05-DT30",
+      "type": "negative",
+      "keyword": "'",
+      "leakPatterns": [
+        "Database Error",
+        "SQLITE_ERROR"
+      ]
+    },
+    "emptyCatalog": {
+      "id": "FR05-AT23",
+      "ref": "HW02 FR05-DT21",
+      "type": "edge",
+      "deleteIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "serverErrorHtml": {
+      "id": "FR05-AT24",
+      "ref": "HW02 FR05-DT46",
+      "type": "negative",
+      "status": 500,
+      "body": "<h1>Database Error</h1><p>SQLITE_ERROR: near \"x\": syntax error</p>"
+    },
+    "englishLocale": {
+      "id": "FR05-AT25",
+      "ref": "HW02 FR05-DT26",
+      "type": "edge",
+      "locale": "en-US",
+      "name": "iPhone 15 Pro Max",
+      "expected": "30.000.000 ₫"
+    },
+    "slowNetwork": {
+      "id": "FR05-AT26",
+      "ref": "HW02 FR05-DT25",
+      "type": "edge",
+      "delayMs": 3000,
+      "loadingPattern": "đang tải|loading"
+    }
   }
 }

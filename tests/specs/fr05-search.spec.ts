@@ -137,6 +137,22 @@ test.describe('FR-05 Xem danh sách & tìm kiếm sản phẩm', () => {
     linkBug('BUG-FR05-11 (render HTML lỗi từ server)');
   });
 
+  test(`${S.slowNetwork.id} [${S.slowNetwork.type}] API chậm ${S.slowNetwork.delayMs} ms → có chỉ báo loading trong lúc chờ`, async ({ page }) => {
+    await page.route('**/api/products**', async (route) => {
+      await new Promise((r) => setTimeout(r, S.slowNetwork.delayMs));
+      await route.continue();
+    });
+    const home = new HomePage(page);
+    await page.goto('http://localhost:5173/');
+    // Trong thời gian chờ: chưa có thẻ nào, phải thấy chỉ báo loading (FR-05 "trạng thái loading").
+    await expect(home.cards).toHaveCount(0);
+    const loading = home.main
+      .getByText(new RegExp(S.slowNetwork.loadingPattern, 'i'))
+      .or(home.main.locator('[role="status"], [aria-busy="true"], .animate-spin'));
+    await expect(loading.first(), 'chỉ báo loading').toBeVisible({ timeout: S.slowNetwork.delayMs - 1000 });
+    linkBug('BUG-FR05-12 (không có trạng thái loading)');
+  });
+
   test.describe(() => {
     test.use({ locale: S.englishLocale.locale });
     test(`${S.englishLocale.id} [${S.englishLocale.type}] locale en-US vẫn hiển thị giá kiểu Việt Nam`, async ({ page }) => {
