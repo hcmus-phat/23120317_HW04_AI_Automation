@@ -1,44 +1,228 @@
 {
   "users": {
-    "second": { "name": "User Hai", "email": "user2@eshop.com", "password": "User2234!" }
+    "second": {
+      "name": "User Hai",
+      "email": "user2@eshop.com",
+      "password": "User2234!"
+    }
   },
   "listing": {
-    "id": "FR18-AT01", "ref": "HW02 FR18-DT01", "type": "positive",
+    "id": "FR18-AT01",
+    "ref": "HW02 FR18-DT01",
+    "type": "positive",
     "orders": [
-      { "owner": "test", "total_amount": 30500000, "shipping_address": "227 Nguyen Van Cu, Q5", "state": "pending", "userName": "Test User", "total": "30.500.000 ₫", "label": "Chờ xác nhận" },
-      { "owner": "second", "total_amount": 6000000, "shipping_address": "1 Le Loi, Q1", "state": "shipping", "userName": "User Hai", "total": "6.000.000 ₫", "label": "Đang giao" }
+      {
+        "owner": "test",
+        "total_amount": 30500000,
+        "shipping_address": "227 Nguyen Van Cu, Q5",
+        "state": "pending",
+        "userName": "Test User",
+        "total": "30.500.000 ₫",
+        "label": "Chờ xác nhận"
+      },
+      {
+        "owner": "second",
+        "total_amount": 6000000,
+        "shipping_address": "1 Le Loi, Q1",
+        "state": "shipping",
+        "userName": "User Hai",
+        "total": "6.000.000 ₫",
+        "label": "Đang giao"
+      }
     ]
   },
   "buttonsByState": [
-    { "id": "FR18-AT02", "ref": "HW02 FR18-DT02", "type": "positive", "state": "pending", "buttons": ["Xác nhận", "Hủy"] },
-    { "id": "FR18-AT03", "ref": "HW02 FR18-DT04", "type": "positive", "state": "confirmed", "buttons": ["Giao hàng", "Hủy"] },
-    { "id": "FR18-AT04", "ref": "HW02 FR18-DT06", "type": "positive", "state": "shipping", "buttons": ["Hoàn thành"] },
-    { "id": "FR18-AT05", "ref": "HW02 FR18-DT07", "type": "edge", "state": "delivered", "buttons": [] },
-    { "id": "FR18-AT06", "ref": "HW02 FR18-DT08", "type": "negative", "state": "canceled", "buttons": [] }
+    {
+      "id": "FR18-AT02",
+      "ref": "HW02 FR18-DT02",
+      "type": "positive",
+      "state": "pending",
+      "buttons": [
+        "Xác nhận",
+        "Hủy"
+      ]
+    },
+    {
+      "id": "FR18-AT03",
+      "ref": "HW02 FR18-DT04",
+      "type": "positive",
+      "state": "confirmed",
+      "buttons": [
+        "Giao hàng",
+        "Hủy"
+      ]
+    },
+    {
+      "id": "FR18-AT04",
+      "ref": "HW02 FR18-DT06",
+      "type": "positive",
+      "state": "shipping",
+      "buttons": [
+        "Hoàn thành"
+      ]
+    },
+    {
+      "id": "FR18-AT05",
+      "ref": "HW02 FR18-DT07",
+      "type": "edge",
+      "state": "delivered",
+      "buttons": []
+    },
+    {
+      "id": "FR18-AT06",
+      "ref": "HW02 FR18-DT08",
+      "type": "negative",
+      "state": "canceled",
+      "buttons": []
+    }
   ],
   "actions": [
-    { "id": "FR18-AT07", "ref": "HW02 FR18-DT02", "type": "positive", "state": "pending", "button": "Xác nhận", "to": "confirmed", "label": "Đã xác nhận" },
-    { "id": "FR18-AT08", "ref": "HW02 FR18-DT03", "type": "positive", "state": "pending", "button": "Hủy", "to": "canceled", "label": "Đã hủy" },
-    { "id": "FR18-AT09", "ref": "HW02 FR18-DT04", "type": "positive", "state": "confirmed", "button": "Giao hàng", "to": "shipping", "label": "Đang giao" },
-    { "id": "FR18-AT10", "ref": "HW02 FR18-DT05", "type": "positive", "state": "confirmed", "button": "Hủy", "to": "canceled", "label": "Đã hủy" },
-    { "id": "FR18-AT11", "ref": "HW02 FR18-DT06", "type": "positive", "state": "shipping", "button": "Hoàn thành", "to": "delivered", "label": "Đã giao" }
+    {
+      "id": "FR18-AT07",
+      "ref": "HW02 FR18-DT02",
+      "type": "positive",
+      "state": "pending",
+      "button": "Xác nhận",
+      "to": "confirmed",
+      "label": "Đã xác nhận"
+    },
+    {
+      "id": "FR18-AT08",
+      "ref": "HW02 FR18-DT03",
+      "type": "positive",
+      "state": "pending",
+      "button": "Hủy",
+      "to": "canceled",
+      "label": "Đã hủy"
+    },
+    {
+      "id": "FR18-AT09",
+      "ref": "HW02 FR18-DT04",
+      "type": "positive",
+      "state": "confirmed",
+      "button": "Giao hàng",
+      "to": "shipping",
+      "label": "Đang giao"
+    },
+    {
+      "id": "FR18-AT10",
+      "ref": "HW02 FR18-DT05",
+      "type": "positive",
+      "state": "confirmed",
+      "button": "Hủy",
+      "to": "canceled",
+      "label": "Đã hủy"
+    },
+    {
+      "id": "FR18-AT11",
+      "ref": "HW02 FR18-DT06",
+      "type": "positive",
+      "state": "shipping",
+      "button": "Hoàn thành",
+      "to": "delivered",
+      "label": "Đã giao"
+    }
   ],
   "money": [
-    { "id": "FR18-AT12", "ref": "HW02 FR18-BVA08", "type": "edge", "amount": 1, "expected": "1 ₫" },
-    { "id": "FR18-AT13", "ref": "HW02 FR18-BVA09", "type": "edge", "amount": 999, "expected": "999 ₫" },
-    { "id": "FR18-AT14", "ref": "HW02 FR18-BVA10", "type": "edge", "amount": 1000, "expected": "1.000 ₫" },
-    { "id": "FR18-AT15", "ref": "HW02 FR18-BVA14", "type": "edge", "amount": 1000001, "expected": "1.000.001 ₫" }
+    {
+      "id": "FR18-AT12",
+      "ref": "HW02 FR18-BVA08",
+      "type": "edge",
+      "amount": 1,
+      "expected": "1 ₫"
+    },
+    {
+      "id": "FR18-AT13",
+      "ref": "HW02 FR18-BVA09",
+      "type": "edge",
+      "amount": 999,
+      "expected": "999 ₫"
+    },
+    {
+      "id": "FR18-AT14",
+      "ref": "HW02 FR18-BVA10",
+      "type": "edge",
+      "amount": 1000,
+      "expected": "1.000 ₫"
+    },
+    {
+      "id": "FR18-AT15",
+      "ref": "HW02 FR18-BVA14",
+      "type": "edge",
+      "amount": 1000001,
+      "expected": "1.000.001 ₫"
+    }
   ],
   "addresses": [
-    { "id": "FR18-AT16", "ref": "HW02 FR18-BVA04", "type": "edge", "address": "A", "expectedText": "A" },
-    { "id": "FR18-AT17", "ref": "HW02 FR18-DT17", "type": "negative", "address": "<b>BOLD</b>", "expectedText": "<b>BOLD</b>", "forbiddenSelector": "b" },
-    { "id": "FR18-AT18", "ref": "HW02 FR18-DT18", "type": "negative", "address": "<img src=x onerror=alert('XSS')>", "expectedText": "<img src=x onerror=alert('XSS')>", "forbiddenSelector": "img" },
-    { "id": "FR18-AT19", "ref": "HW02 FR18-S09", "type": "edge", "address": null, "expectedText": "Chưa cập nhật" }
+    {
+      "id": "FR18-AT16",
+      "ref": "HW02 FR18-BVA04",
+      "type": "edge",
+      "address": "A",
+      "expectedText": "A"
+    },
+    {
+      "id": "FR18-AT17",
+      "ref": "HW02 FR18-DT17",
+      "type": "negative",
+      "address": "<b>BOLD</b>",
+      "expectedText": "<b>BOLD</b>",
+      "forbiddenSelector": "b"
+    },
+    {
+      "id": "FR18-AT18",
+      "ref": "HW02 FR18-DT18",
+      "type": "negative",
+      "address": "<img src=x onerror=alert('XSS')>",
+      "expectedText": "<img src=x onerror=alert('XSS')>",
+      "forbiddenSelector": "img"
+    },
+    {
+      "id": "FR18-AT19",
+      "ref": "HW02 FR18-S09",
+      "type": "edge",
+      "address": null,
+      "expectedText": "Chưa cập nhật"
+    }
   ],
   "access": {
-    "nonAdminLogin": { "id": "FR18-AT20", "ref": "HW02 FR18-DT11", "type": "negative", "alert": "Bạn không phải là admin!" },
-    "userTokenInjected": { "id": "FR18-AT21", "ref": "HW02 FR18-DT13", "type": "negative" }
+    "nonAdminLogin": {
+      "id": "FR18-AT20",
+      "ref": "HW02 FR18-DT11",
+      "type": "negative",
+      "alert": "Bạn không phải là admin!"
+    },
+    "userTokenInjected": {
+      "id": "FR18-AT21",
+      "ref": "HW02 FR18-DT13",
+      "type": "negative"
+    }
   },
-  "englishLocale": { "id": "FR18-AT22", "ref": "HW02 FR18-DT21", "type": "edge", "locale": "en-US", "amount": 30500000, "expected": "30.500.000 ₫" },
-  "staleAction": { "id": "FR18-AT23", "ref": "HW02 FR18-DT16", "type": "edge", "button": "Xác nhận", "alertPrefix": "Lỗi: ", "finalLabel": "Đã hủy" }
+  "englishLocale": {
+    "id": "FR18-AT22",
+    "ref": "HW02 FR18-DT21",
+    "type": "edge",
+    "locale": "en-US",
+    "amount": 30500000,
+    "expected": "30.500.000 ₫"
+  },
+  "staleAction": {
+    "id": "FR18-AT23",
+    "ref": "HW02 FR18-DT16",
+    "type": "edge",
+    "button": "Xác nhận",
+    "alertPrefix": "Lỗi: ",
+    "finalLabel": "Đã hủy"
+  },
+  "htmlUserName": {
+    "id": "FR18-AT24",
+    "ref": "HW02 FR18-DT23",
+    "type": "negative",
+    "user": {
+      "name": "<i>Hacker</i>",
+      "email": "hacker@eshop.com",
+      "password": "Hacker123!"
+    },
+    "expectedText": "<i>Hacker</i>"
+  }
 }

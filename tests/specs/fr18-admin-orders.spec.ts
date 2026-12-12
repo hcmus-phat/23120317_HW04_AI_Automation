@@ -128,6 +128,17 @@ test.describe('FR-18 Quản lý đơn hàng (Admin)', () => {
     });
   });
 
+  test(`${data.htmlUserName.id} [${data.htmlUserName.type}] tên người đặt chứa HTML hiển thị nguyên văn`, async ({ page, request }) => {
+    const h = data.htmlUserName;
+    await register(request, h.user);
+    const token = await login(request, h.user);
+    const id = await checkout(request, token, { total_amount: 100000, shipping_address: 'x' });
+    const admin = new AdminOrdersPage(page);
+    await admin.gotoOrders();
+    await expect(admin.cell(id, 'user')).toHaveText(h.expectedText);
+    await expect(admin.cell(id, 'user').locator('i')).toHaveCount(0);
+  });
+
   test(`${data.staleAction.id} [${data.staleAction.type}] danh sách cũ: user đã tự hủy, admin bấm "${data.staleAction.button}" → báo lỗi, đơn hiển thị Đã hủy`, async ({ page, request }) => {
     const id = await createOrderAt(request, userToken, adminToken, 'pending');
     const dialogs = collectDialogs(page);
