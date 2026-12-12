@@ -1,0 +1,42 @@
+{
+  "labels": {
+    "pending": "Chờ xác nhận",
+    "confirmed": "Đã xác nhận",
+    "shipping": "Đang giao",
+    "delivered": "Đã giao",
+    "canceled": "Đã hủy"
+  },
+  "cancelButtonByState": [
+    { "id": "FR10-AT01", "ref": "HW02 FR10-DT04", "type": "positive", "state": "pending", "cancelVisible": true },
+    { "id": "FR10-AT02", "ref": "HW02 FR10-DT05", "type": "positive", "state": "confirmed", "cancelVisible": true },
+    { "id": "FR10-AT03", "ref": "HW02 FR10-DT10", "type": "negative", "state": "shipping", "cancelVisible": false },
+    { "id": "FR10-AT04", "ref": "HW02 FR10-DT10", "type": "negative", "state": "delivered", "cancelVisible": false },
+    { "id": "FR10-AT05", "ref": "HW02 FR10-DT10", "type": "negative", "state": "canceled", "cancelVisible": false }
+  ],
+  "userCancelViaUi": [
+    { "id": "FR10-AT06", "ref": "HW02 FR10-DT04", "type": "positive", "state": "pending", "alert": "Hủy đơn thành công!", "final": "canceled" },
+    { "id": "FR10-AT07", "ref": "HW02 FR10-DT05", "type": "positive", "state": "confirmed", "alert": "Hủy đơn thành công!", "final": "canceled" }
+  ],
+  "adminPathViaUi": {
+    "id": "FR10-AT08", "ref": "HW02 FR10-DT01..03, DT08", "type": "positive",
+    "steps": [
+      { "button": "Xác nhận", "to": "confirmed" },
+      { "button": "Giao hàng", "to": "shipping" },
+      { "button": "Hoàn thành", "to": "delivered" }
+    ]
+  },
+  "staleCancel": {
+    "id": "FR10-AT09", "ref": "HW02 FR10-DT14", "type": "edge",
+    "moveTo": "delivered", "alertContains": "Lỗi", "final": "delivered"
+  },
+  "invalidTransitions": [
+    { "id": "FR10-AT10", "ref": "HW02 FR10-DT11", "type": "negative", "actor": "admin", "from": "delivered", "to": "canceled" },
+    { "id": "FR10-AT11", "ref": "HW02 FR10-DT12", "type": "negative", "actor": "admin", "from": "canceled", "to": "delivered" },
+    { "id": "FR10-AT12", "ref": "HW02 FR10-DT16", "type": "negative", "actor": "admin", "from": "pending", "to": "shipping" },
+    { "id": "FR10-AT13", "ref": "HW02 FR10-DT17", "type": "negative", "actor": "admin", "from": "shipping", "to": "confirmed" },
+    { "id": "FR10-AT14", "ref": "HW02 FR10-DT19", "type": "edge", "actor": "admin", "from": "pending", "to": "pending" },
+    { "id": "FR10-AT15", "ref": "HW02 FR10-DT20", "type": "edge", "actor": "admin", "from": "pending", "to": "CONFIRMED" },
+    { "id": "FR10-AT16", "ref": "HW02 FR10-DT13", "type": "negative", "actor": "user-cancel", "from": "shipping", "to": "canceled" },
+    { "id": "FR10-AT17", "ref": "HW02 FR10-DT27", "type": "negative", "actor": "user-on-admin-api", "from": "pending", "to": "confirmed" }
+  ]
+}
