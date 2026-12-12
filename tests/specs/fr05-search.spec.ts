@@ -1,10 +1,12 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, Page } from '@playwright/test';
 import { HomePage } from '../pages/HomePage';
 import { resetDb, collectDialogs, createProduct, deleteProduct, linkBug, norm } from '../helpers/sut';
 import searchCases from '../data/fr05-search.json';
 import display from '../data/fr05-display.json';
 
 const S = display.scenarios;
+/** Vùng thông báo lỗi trong <main> (bất kỳ text chứa "lỗi"/"error"). */
+const errorMessage = (page: Page) => page.getByRole('main').getByText(/lỗi|error/i).first();
 
 test.describe('FR-05 Xem danh sách & tìm kiếm sản phẩm', () => {
   // Fix review: v1 chỉ reset 1 lần (beforeAll) → sản phẩm tạo ở test giá rò sang test khác.
@@ -127,11 +129,22 @@ test.describe('FR-05 Xem danh sách & tìm kiếm sản phẩm', () => {
   });
 
   test(`${S.serverErrorHtml.id} [${S.serverErrorHtml.type}] API trả HTML lỗi 500 → không render HTML, không lộ lỗi DB`, async ({ page }) => {
+    // Fix review (phát hiện khi chạy WebKit): mock thiếu header CORS → WebKit chặn response, trang trống,
+    // và test assert ngay khi thấy tiêu đề → PASS giả. Thêm CORS như server thật (cors()) + chờ response mock.
     await page.route('**/api/products**', (route) =>
-      route.fulfill({ status: S.serverErrorHtml.status, contentType: 'text/html', body: S.serverErrorHtml.body }),
+      route.fulfill({
+        status: S.serverErrorHtml.status,
+        contentType: 'text/html',
+        headers: { 'Access-Control-Allow-Origin': '*' },
+        body: S.serverErrorHtml.body,
+      }),
     );
+    const mocked = page.waitForResponse((r) => r.url().includes('/api/products'));
     await page.goto('http://localhost:5173/');
+    await mocked;
     await expect(page.getByRole('heading', { name: 'Danh sách sản phẩm' })).toBeVisible();
+    // Neo dương: trang phải phản ứng với lỗi (hiển thị thông báo lỗi nào đó), không được im lặng.
+    await expect(errorMessage(page), 'phải có thông báo lỗi cho người dùng').toBeVisible();
     await expect.soft(page.locator('h1')).toHaveCount(1);
     await expect(page.getByText('SQLITE_ERROR')).toHaveCount(0);
     linkBug('BUG-FR05-11 (render HTML lỗi từ server)');
