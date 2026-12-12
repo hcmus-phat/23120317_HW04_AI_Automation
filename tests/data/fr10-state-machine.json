@@ -197,5 +197,23 @@
       ],
       "errorPattern": ""
     }
+  ],
+  "authGuards": [
+    {
+      "id": "FR10-AT18",
+      "ref": "HW02 FR10-DT25",
+      "type": "negative",
+      "call": "user-cancel",
+      "token": "none",
+      "expectStatus": 401
+    },
+    {
+      "id": "FR10-AT19",
+      "ref": "HW02 FR10-DT26",
+      "type": "negative",
+      "call": "admin-status",
+      "token": "Bearer abc.def.ghi",
+      "expectStatus": 403
+    }
   ]
 }

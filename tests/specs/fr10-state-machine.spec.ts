@@ -3,7 +3,7 @@ import { ProfilePage } from '../pages/ProfilePage';
 import { AdminOrdersPage } from '../pages/AdminOrdersPage';
 import {
   resetDb, login, ADMIN_ACC, USER_ACC, createOrderAt, getStatus, setStatus, userCancel,
-  useWebToken, collectDialogs, linkBug, Status,
+  useWebToken, collectDialogs, linkBug, Status, API,
 } from '../helpers/sut';
 import data from '../data/fr10-state-machine.json';
 
@@ -93,6 +93,18 @@ test.describe('FR-10 Order State Machine', () => {
     await expect.poll(() => dialogs[0] ?? '').toContain(data.staleCancel.alertContains);
     expect(await getStatus(request, id)).toBe(data.staleCancel.final);
   });
+
+  for (const tc of data.authGuards) {
+    test(`${tc.id} [${tc.type}] ${tc.call} với token "${tc.token}" → ${tc.expectStatus}, trạng thái giữ pending`, async ({ request }) => {
+      const id = await createOrderAt(request, userToken, adminToken, 'pending');
+      const headers: Record<string, string> = tc.token === 'none' ? {} : { Authorization: tc.token };
+      const res = tc.call === 'user-cancel'
+        ? await request.put(`${API}/orders/${id}/cancel`, { headers, data: {} })
+        : await request.put(`${API}/admin/orders/${id}/status`, { headers, data: { status: 'confirmed' } });
+      expect(res.status()).toBe(tc.expectStatus);
+      expect(await getStatus(request, id)).toBe('pending');
+    });
+  }
 
   for (const tc of data.invalidTransitions) {
     test(`${tc.id} [${tc.type}] ${tc.actor}: ${tc.from} → ${tc.to} phải bị từ chối, trạng thái giữ nguyên`, async ({ request }) => {
