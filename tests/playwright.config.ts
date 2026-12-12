@@ -17,6 +17,7 @@ export default defineConfig({
   reporter: [
     ['list'],
     ['html', { outputFolder: REPORT_DIR, open: 'never', title: `Run by: ${STUDENT_ID} · ${RUN_AT}` }],
+    ['json', { outputFile: `${REPORT_DIR}/results.json` }],
   ],
   metadata: { 'Run by': STUDENT_ID, 'Run at (ISO)': RUN_AT },
   use: {
