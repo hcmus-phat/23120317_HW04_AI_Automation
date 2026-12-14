@@ -1,3 +1,5 @@
+cf80ce5 README: self-assessed grade 97/100
+89187d0 Update git-log.txt
 669667b Add demo video link (YouTube unlisted), refresh FR-10 reports from the recorded run
 009a1d8 Update git-log.txt
 acc85fb Docs: link GitHub issues #19–#38, issue page screenshots, rebuilt PDFs
