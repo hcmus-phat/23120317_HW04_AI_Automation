@@ -12,9 +12,9 @@
 | 1 | Task 1 – Feature A (FR-05) | 25 | 25 |
 | 1 | Task 1 – Feature B (FR-10) | 25 | 25 |
 | 1 | Task 1 – Feature C (FR-18) | 25 | 25 |
-| 2 | Task 2 – Demo video | 15 | _<điền sau khi có video>_ |
-| 3 | Agent Skills | 10 | _<điền: có skill; video demo skill?>_ |
-| | **Total** | **100** | _<tổng>_ |
+| 2 | Task 2 – Demo video | 15 | 15 |
+| 3 | Agent Skills | 10 | 7 (có skill + prompts; chưa có video demo skill) |
+| | **Total** | **100** | **97** |
 
 ## 2. Test summary report
 
