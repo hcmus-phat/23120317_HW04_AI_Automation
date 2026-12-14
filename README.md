@@ -42,7 +42,7 @@
 | **Tổng** | | | **210** | **210** | **126** | **84** | |
 
 - **Video demo:** https://youtu.be/c8SwjgKMO9M (unlisted, 7:59, tiếng Việt – demo FR-10 trên 3 trình duyệt)
-- **Video demo Agent Skill:** _<dán link YouTube nếu có>_
+- **Video demo Agent Skill:** không có – skill nộp kèm trong `skills/` (đã tự trừ 3 điểm mục Agent Skills)
 - Chi tiết: [report/MAIN-REPORT.md](report/MAIN-REPORT.md) · Bug: [bugs/BUG-REPORT.md](bugs/BUG-REPORT.md)
 
 ## 3. Cấu trúc bài nộp
