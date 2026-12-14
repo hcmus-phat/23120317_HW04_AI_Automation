@@ -1,3 +1,5 @@
+9cc08fd Human review notes in AI log; README final links
+af5f46a Update git-log.txt
 cf80ce5 README: self-assessed grade 97/100
 89187d0 Update git-log.txt
 669667b Add demo video link (YouTube unlisted), refresh FR-10 reports from the recorded run
