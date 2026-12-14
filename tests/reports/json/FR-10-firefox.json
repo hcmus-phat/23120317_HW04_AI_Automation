@@ -20,7 +20,7 @@
     "maxFailures": 0,
     "metadata": {
       "Run by": "23120317",
-      "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+      "Run at (ISO)": "2026-12-14T03:38:59.774Z",
       "actualWorkers": 1
     },
     "preserveOutput": "always",
@@ -31,7 +31,7 @@
         "retries": 0,
         "metadata": {
           "Run by": "23120317",
-          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "Run at (ISO)": "2026-12-14T03:38:59.774Z",
           "actualWorkers": 1
         },
         "id": "chromium",
@@ -49,7 +49,7 @@
         "retries": 0,
         "metadata": {
           "Run by": "23120317",
-          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "Run at (ISO)": "2026-12-14T03:38:59.774Z",
           "actualWorkers": 1
         },
         "id": "firefox",
@@ -67,7 +67,7 @@
         "retries": 0,
         "metadata": {
           "Run by": "23120317",
-          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "Run at (ISO)": "2026-12-14T03:38:59.774Z",
           "actualWorkers": 1
         },
         "id": "webkit",
@@ -89,7 +89,7 @@
         "retries": 0,
         "metadata": {
           "Run by": "23120317",
-          "Run at (ISO)": "2026-12-12T11:21:30.974Z",
+          "Run at (ISO)": "2026-12-14T03:38:59.774Z",
           "actualWorkers": 1
         },
         "name": "firefox",
@@ -132,7 +132,7 @@
         {
           "outputFolder": "reports/FR-10-firefox",
           "open": "never",
-          "title": "Run by: 23120317 · 2026-12-12T11:21:30.974Z"
+          "title": "Run by: 23120317 · 2026-12-14T03:38:59.774Z"
         }
       ],
       [
@@ -184,12 +184,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3391,
+                      "duration": 3837,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:31.484Z",
+                      "startTime": "2026-12-14T03:39:00.318Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -224,12 +224,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2739,
+                      "duration": 2919,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:35.346Z",
+                      "startTime": "2026-12-14T03:39:05.161Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -269,10 +269,10 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7785,
+                      "duration": 8109,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    13 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    13 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51",
                         "location": {
                           "file": "D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts",
                           "column": 51,
@@ -287,13 +287,13 @@
                             "column": 51,
                             "line": 40
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  38 |       await expect(profile.status(id)).toHaveText(label(tc.state));\n  39 |       if (tc.cancelVisible) await expect(profile.cancelButton(id)).toBeEnabled();\n> 40 |       else await expect(profile.cancelButton(id)).toHaveCount(0);\n     |                                                   ^\n  41 |     });\n  42 |   }\n  43 |\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('table').getByRole('row').filter({ has: getByRole('cell', { name: '#1', exact: true }) }).getByRole('button', { name: 'Hủy đơn' })\u001b[22m\n\u001b[2m    13 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n \u001b[90m 38 |\u001b[39m       \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mstatus(id))\u001b[33m.\u001b[39mtoHaveText(label(tc\u001b[33m.\u001b[39mstate))\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mcancelVisible) \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m       \u001b[36melse\u001b[39m \u001b[36mawait\u001b[39m expect(profile\u001b[33m.\u001b[39mcancelButton(id))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m   }\n \u001b[90m 43 |\u001b[39m\n\u001b[2m    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:40:51\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:38.091Z",
+                      "startTime": "2026-12-14T03:39:08.085Z",
                       "annotations": [
                         {
                           "type": "bug",
@@ -343,12 +343,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3481,
+                      "duration": 4000,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:46.620Z",
+                      "startTime": "2026-12-14T03:39:17.370Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -383,12 +383,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2743,
+                      "duration": 2859,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:50.592Z",
+                      "startTime": "2026-12-14T03:39:22.112Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -423,12 +423,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2935,
+                      "duration": 3273,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:53.338Z",
+                      "startTime": "2026-12-14T03:39:24.976Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -463,12 +463,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2893,
+                      "duration": 3366,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:56.278Z",
+                      "startTime": "2026-12-14T03:39:28.254Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -503,12 +503,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5543,
+                      "duration": 6458,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:21:59.176Z",
+                      "startTime": "2026-12-14T03:39:31.625Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -548,12 +548,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2905,
+                      "duration": 3193,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:04.724Z",
+                      "startTime": "2026-12-14T03:39:38.094Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -588,12 +588,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 155,
+                      "duration": 226,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:07.632Z",
+                      "startTime": "2026-12-14T03:39:41.292Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -622,12 +622,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 154,
+                      "duration": 222,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:07.790Z",
+                      "startTime": "2026-12-14T03:39:41.522Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -656,12 +656,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 177,
+                      "duration": 248,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:07.946Z",
+                      "startTime": "2026-12-14T03:39:41.747Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -695,7 +695,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 155,
+                      "duration": 248,
                       "error": {
                         "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
                         "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
@@ -713,13 +713,13 @@
                             "column": 64,
                             "line": 118
                           },
-                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m\n\u001b[2m    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:08.125Z",
+                      "startTime": "2026-12-14T03:39:41.998Z",
                       "annotations": [
                         {
                           "type": "bug",
@@ -764,12 +764,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 220,
+                      "duration": 272,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:09.076Z",
+                      "startTime": "2026-12-14T03:39:43.473Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -798,12 +798,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 181,
+                      "duration": 229,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:09.319Z",
+                      "startTime": "2026-12-14T03:39:43.777Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -832,12 +832,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 163,
+                      "duration": 204,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:09.503Z",
+                      "startTime": "2026-12-14T03:39:44.010Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -866,12 +866,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 156,
+                      "duration": 188,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:09.668Z",
+                      "startTime": "2026-12-14T03:39:44.217Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -905,7 +905,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 157,
+                      "duration": 195,
                       "error": {
                         "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
                         "stack": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
@@ -923,13 +923,13 @@
                             "column": 64,
                             "line": 118
                           },
-                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                          "message": "Error: HTTP status trong [400, 499]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m\n\u001b[2m    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:09.826Z",
+                      "startTime": "2026-12-14T03:39:44.409Z",
                       "annotations": [
                         {
                           "type": "bug",
@@ -979,7 +979,7 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 198,
+                      "duration": 231,
                       "error": {
                         "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
                         "stack": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64",
@@ -997,13 +997,13 @@
                             "column": 64,
                             "line": 118
                           },
-                          "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n  116 |       // Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\n  117 |       const [lo, hi] = tc.expectStatus;\n> 118 |       expect(res.status(), `HTTP status trong [${lo}, ${hi}]`).toBeGreaterThanOrEqual(lo);\n      |                                                                ^\n  119 |       expect(res.status()).toBeLessThanOrEqual(hi);\n  120 |       if (tc.errorPattern) expect(await res.json()).toMatchObject({ error: expect.stringContaining(tc.errorPattern) });\n  121 |       expect(await getStatus(request, id), 'trạng thái không đổi').toBe(tc.from);\n    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64"
+                          "message": "Error: HTTP status trong [403, 403]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m403\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n \u001b[90m 116 |\u001b[39m       \u001b[90m// Fix review: v1 ép đúng 400; đặc tả chỉ yêu cầu \"trả lỗi\" → chấp nhận dải 4xx (riêng phân quyền phải 403).\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m [lo\u001b[33m,\u001b[39m hi] \u001b[33m=\u001b[39m tc\u001b[33m.\u001b[39mexpectStatus\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`HTTP status trong [${lo}, ${hi}]`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(lo)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeLessThanOrEqual(hi)\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39merrorPattern) expect(\u001b[36mawait\u001b[39m res\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mtoMatchObject({ error\u001b[33m:\u001b[39m expect\u001b[33m.\u001b[39mstringContaining(tc\u001b[33m.\u001b[39merrorPattern) })\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m       expect(\u001b[36mawait\u001b[39m getStatus(request\u001b[33m,\u001b[39m id)\u001b[33m,\u001b[39m \u001b[32m'trạng thái không đổi'\u001b[39m)\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mfrom)\u001b[33m;\u001b[39m\n\u001b[2m    at D:\\University\\Testing\\HW04\\tests\\specs\\fr10-state-machine.spec.ts:118:64\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-12T11:22:10.403Z",
+                      "startTime": "2026-12-14T03:39:45.126Z",
                       "annotations": [
                         {
                           "type": "bug",
@@ -1039,8 +1039,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-12T11:21:30.979Z",
-    "duration": 39662.928,
+    "startTime": "2026-12-14T03:38:59.777Z",
+    "duration": 45629.214,
     "expected": 15,
     "skipped": 0,
     "unexpected": 4,

@@ -36,6 +36,6 @@ fs.writeFileSync(R + 'MAIN-REPORT.md', out);
 
 // README: test summary
 const readme = fs.readFileSync('../README.md', 'utf8');
-const rs = `## 2. Test summary report\n\n${summary.replace('## 1. Test summary\n\n', '')}\n- **Video demo:** _<dán link YouTube unlisted>_\n- **Video demo Agent Skill:** _<dán link YouTube nếu có>_\n- Chi tiết: [report/MAIN-REPORT.md](report/MAIN-REPORT.md) · Bug: [bugs/BUG-REPORT.md](bugs/BUG-REPORT.md)\n`;
+const rs = `## 2. Test summary report\n\n${summary.replace('## 1. Test summary\n\n', '')}\n- **Video demo:** https://youtu.be/c8SwjgKMO9M (unlisted, 7:59, tiếng Việt – demo FR-10 trên 3 trình duyệt)\n- **Video demo Agent Skill:** _<dán link YouTube nếu có>_\n- Chi tiết: [report/MAIN-REPORT.md](report/MAIN-REPORT.md) · Bug: [bugs/BUG-REPORT.md](bugs/BUG-REPORT.md)\n`;
 fs.writeFileSync('../README.md', readme.replace(/<!-- SUMMARY -->|## 2\. Test summary report[\s\S]*?(?=\n## 3\.)/, rs.replace(/\.\.\/tests\//g, 'tests/')));
 console.log('assembled', totalTc, sum('passed'), sum('failed'));

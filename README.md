@@ -33,15 +33,15 @@
 | FR-05 | chromium | 2026-12-12T11:13:16.514Z | 27 | 27 | 8 | 19 | [index.html](tests/reports/FR-05-chromium/index.html) |
 | FR-05 | firefox | 2026-12-12T11:15:27.836Z | 27 | 27 | 8 | 19 | [index.html](tests/reports/FR-05-firefox/index.html) |
 | FR-05 | webkit | 2026-12-12T11:19:06.923Z | 27 | 27 | 8 | 19 | [index.html](tests/reports/FR-05-webkit/index.html) |
-| FR-10 | chromium | 2026-12-12T11:21:15.883Z | 19 | 19 | 15 | 4 | [index.html](tests/reports/FR-10-chromium/index.html) |
-| FR-10 | firefox | 2026-12-12T11:21:30.979Z | 19 | 19 | 15 | 4 | [index.html](tests/reports/FR-10-firefox/index.html) |
-| FR-10 | webkit | 2026-12-12T11:22:12.005Z | 19 | 19 | 15 | 4 | [index.html](tests/reports/FR-10-webkit/index.html) |
+| FR-10 | chromium | 2026-12-14T03:38:41.971Z | 19 | 19 | 15 | 4 | [index.html](tests/reports/FR-10-chromium/index.html) |
+| FR-10 | firefox | 2026-12-14T03:38:59.777Z | 19 | 19 | 15 | 4 | [index.html](tests/reports/FR-10-firefox/index.html) |
+| FR-10 | webkit | 2026-12-14T03:39:47.020Z | 19 | 19 | 15 | 4 | [index.html](tests/reports/FR-10-webkit/index.html) |
 | FR-18 | chromium | 2026-12-12T11:22:30.106Z | 24 | 24 | 19 | 5 | [index.html](tests/reports/FR-18-chromium/index.html) |
 | FR-18 | firefox | 2026-12-12T11:23:19.084Z | 24 | 24 | 19 | 5 | [index.html](tests/reports/FR-18-firefox/index.html) |
 | FR-18 | webkit | 2026-12-12T11:25:12.050Z | 24 | 24 | 19 | 5 | [index.html](tests/reports/FR-18-webkit/index.html) |
 | **Tổng** | | | **210** | **210** | **126** | **84** | |
 
-- **Video demo:** _<dán link YouTube unlisted>_
+- **Video demo:** https://youtu.be/c8SwjgKMO9M (unlisted, 7:59, tiếng Việt – demo FR-10 trên 3 trình duyệt)
 - **Video demo Agent Skill:** _<dán link YouTube nếu có>_
 - Chi tiết: [report/MAIN-REPORT.md](report/MAIN-REPORT.md) · Bug: [bugs/BUG-REPORT.md](bugs/BUG-REPORT.md)
 
